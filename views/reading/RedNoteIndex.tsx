@@ -90,6 +90,13 @@ interface RedNoteIndexProps {
   /** Where the page is scrolled, kept while it's away (an episode open over it) and put back when it mounts again. */
   scrollMemory?: { current: number };
   /**
+   * The account folds left open, kept while the page is away (an episode or the vocabulary section open
+   * over it) and restored when it mounts again — the scroll memory's arrangement, hosted by RedNoteView.
+   * The folds are what make the page tall, so this is also what lets the scroll memory land where it was
+   * saved. Without it the page keeps its own folds, starting shut.
+   */
+  expandedMemory?: { current: ReadonlySet<RedNoteSource> };
+  /**
    * The themed-vocabulary section's entry, or null while it has no themes. The section lives behind this card
    * rather than in a bottom tab of its own: the bar's six tabs are flex-1 with nowrap labels, and a seventh
    * would leave each about 53 px on a 390 px phone — less than the longest label (SENTENCES, ~66 px at its
@@ -104,7 +111,15 @@ interface RedNoteIndexProps {
  * an account header (its name, episode and sentence counts) that opens to that account's episode tiles
  * and folds away again on a second tap. Every fold starts shut.
  */
-export function RedNoteIndex({ collections = REDNOTE_COLLECTIONS, progressIndex, now, onOpenCollection, onScroll, scrollMemory, vocabEntry, onOpenVocab }: RedNoteIndexProps) {
+/** One tap on an account header: its fold opens if it was shut, shuts if it was open. A new set, never a mutation. */
+export function toggledSourceFold(current: ReadonlySet<RedNoteSource>, source: RedNoteSource): ReadonlySet<RedNoteSource> {
+  const next = new Set(current);
+  if (next.has(source)) next.delete(source);
+  else next.add(source);
+  return next;
+}
+
+export function RedNoteIndex({ collections = REDNOTE_COLLECTIONS, progressIndex, now, onOpenCollection, onScroll, scrollMemory, expandedMemory, vocabEntry, onOpenVocab }: RedNoteIndexProps) {
   const scrollerRef = useRef<HTMLDivElement>(null);
   useLayoutEffect(() => {
     if (scrollMemory && scrollerRef.current) scrollerRef.current.scrollTop = scrollMemory.current;
@@ -122,16 +137,15 @@ export function RedNoteIndex({ collections = REDNOTE_COLLECTIONS, progressIndex,
   );
 
   // The source groups are an accordion, collapsed until the reader opens one: with six accounts and two
-  // hundred episodes the landing page is a directory of accounts first, not a wall of tiles. The state is
-  // this page's own — leaving for an episode and coming back starts folded again, which is the point.
-  const [expandedSources, setExpandedSources] = useState<ReadonlySet<RedNoteSource>>(() => new Set());
+  // hundred episodes the landing page is a directory of accounts first, not a wall of tiles. The folds
+  // start shut on the session's first visit; after that the set is the visit's, not the page's — the
+  // hosting view keeps it (expandedMemory, the scroll memory's arrangement) while an episode or the
+  // vocabulary section is open over the page, so coming back finds the folds as they were left.
+  const [expandedSources, setExpandedSources] = useState<ReadonlySet<RedNoteSource>>(() => new Set(expandedMemory?.current));
   const toggleSource = (source: RedNoteSource) => {
-    setExpandedSources(current => {
-      const next = new Set(current);
-      if (next.has(source)) next.delete(source);
-      else next.add(source);
-      return next;
-    });
+    const next = toggledSourceFold(expandedSources, source);
+    setExpandedSources(next);
+    if (expandedMemory) expandedMemory.current = next;
   };
 
   return (

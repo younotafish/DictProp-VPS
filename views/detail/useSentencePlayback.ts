@@ -9,6 +9,9 @@ import { stripSentenceMarkers } from '../../services/sentenceMarkers';
 import { readInTurnOrToggle } from './useExampleSpeech';
 import type { AutoPlayReaderControls } from './useAutoPlayReader';
 
+/** The original recording a sentence carries, when it has one (a RedNote line's, on its record or its favorite). */
+const audioUrlOf = (item: StoredItem | null | undefined): string | undefined => (item?.data as SentenceData)?.audioUrl;
+
 interface SentencePlaybackOptions {
   /** The sentence under review. */
   currentSentenceRef: RefObject<StoredItem | null>;
@@ -56,7 +59,7 @@ export function useSentencePlayback({
     const sentenceId = sentence.data.id;
     const sentences = [stripSentenceMarkers((sentence.data as SentenceData).text)].filter(Boolean);
     if (!sentences.length) return;
-    readInTurnOrToggle(sentences, stopAutoPlay, () => noteListened(sentenceId));
+    readInTurnOrToggle(sentences, stopAutoPlay, () => noteListened(sentenceId), [audioUrlOf(sentence)]);
   }, [noteListened, currentSentenceRef, isSentenceAutoPlayingRef, autoPlayRef, stopAutoPlay]);
 
   // Speak the saved sentence from the top (shared by the swipe gestures and the arrow keys).
@@ -67,8 +70,10 @@ export function useSentencePlayback({
     if (!sentence) return;
     if (isSentenceAutoPlayingRef.current) return;
     stopAutoPlay();
+    const audioUrl = audioUrlOf(s);
     speakNatural(sentence, {
       allowDownload: true,
+      ...(audioUrl ? { audioUrl } : {}),
       onEnd: () => noteListened(s.data.id),
     });
   }, [noteListened, currentSentenceRef, isSentenceAutoPlayingRef, stopAutoPlay]);
@@ -90,8 +95,10 @@ export function useSentencePlayback({
       case 'restart': case 'start': break;
     }
     stopAutoPlay();
+    const audioUrl = audioUrlOf(s);
     speakNatural(sentence, {
       allowDownload: true,
+      ...(audioUrl ? { audioUrl } : {}),
       onEnd: () => noteListened(s.data.id),
     });
   }, [noteListened, currentSentenceRef, isSentenceAutoPlayingRef, autoPlayRef, stopAutoPlay]);
@@ -157,8 +164,10 @@ export function useSentencePlayback({
     // The autoplay effect restarts itself at the selected sentence after the index changes. Starting a
     // separate manual clip here would supersede that chain and pause auto-play.
     if (!keepAutoPlaying && sentence && next) {
+      const audioUrl = audioUrlOf(next);
       speakNatural(sentence, {
         allowDownload: true,
+        ...(audioUrl ? { audioUrl } : {}),
         onEnd: () => noteListened(next.data.id),
       });
     }

@@ -4,7 +4,7 @@
  * Duration, and at least ten of them, with each sentence's clips in the voice it will be read in. Pure, so the plan is
  * tested in node; components/SessionPreload.tsx downloads it.
  */
-import type { TtsStyle } from '../ttsSettings';
+import type { TtsStyle, VoiceSource } from '../ttsSettings';
 import { EMPTY_CARD_MS } from './autoplayController';
 
 /** A comfortable reading pace for the estimate, in words per second at normal speed. */
@@ -20,6 +20,8 @@ export interface PreloadCard {
   id: string;
   /** What auto-play reads on it, in order. */
   texts: readonly string[];
+  /** The original recording of the text at the same index, where it has one (a RedNote line's); aligned with texts. */
+  audioUrls?: readonly (string | undefined)[];
   /** The voice the card switches to when it comes up, if it keeps one of its own (a saved sentence's choice). */
   preferredStyle?: TtsStyle;
   /** Its picture, if one is stored on the device or the server: the item's id, and the server's version when known. */
@@ -36,8 +38,11 @@ export interface PreloadPlan {
   /** The cards covered: from fromIndex up to, not including, toIndex. */
   fromIndex: number;
   toIndex: number;
-  /** Their clips, in reading order, each text once per voice. */
+  /** Their clips, in reading order, each text once per voice. A text with its own recording has no clip
+   *  here in the Original source; in the TTS source its clip is planned like any other. */
   clips: PreloadClip[];
+  /** Their original recordings to fetch (static files, not TTS clips), in reading order, each once. */
+  files: string[];
   /** Their pictures, by item id, with the server's version when known. */
   images: Map<string, string | undefined>;
   /** How long reading those cards should take. */
@@ -59,6 +64,11 @@ export interface PreloadInput {
   rate: number;
   /** The speech style now: the card on screen plays in it, and the cards after it start from it. */
   currentStyle: TtsStyle;
+  /**
+   * The voice source now, when the caller says: in the TTS source a text's recording is not played, so
+   * its clip is planned like any other's. Unstated, the plan keeps the default, Original.
+   */
+  voiceSource?: VoiceSource;
   minCards?: number;
   cover?: number;
 }
@@ -87,7 +97,9 @@ export function planAutoplayPreload(input: PreloadInput): PreloadPlan {
   const fromIndex = Math.max(0, Math.min(Math.floor(input.fromIndex), cards.length));
   const target = cover * Math.max(0, remainingMs);
   const clips: PreloadClip[] = [];
+  const files: string[] = [];
   const seen = new Set<string>();
+  const seenFiles = new Set<string>();
   const images = new Map<string, string | undefined>();
   let style = currentStyle;
   let estimateMs = 0;
@@ -95,17 +107,22 @@ export function planAutoplayPreload(input: PreloadInput): PreloadPlan {
   while (index < cards.length && (index - fromIndex < minCards || estimateMs < target)) {
     const card = cards[index];
     if (index > fromIndex) style = card.preferredStyle ?? style;
-    for (const text of card.texts) {
+    card.texts.forEach((text, textIndex) => {
+      const audioUrl = input.voiceSource === 'tts' ? undefined : card.audioUrls?.[textIndex];
+      if (audioUrl) {
+        if (!seenFiles.has(audioUrl)) { seenFiles.add(audioUrl); files.push(audioUrl); }
+        return;
+      }
       const key = `${style}\n${text}`;
-      if (seen.has(key)) continue;
+      if (seen.has(key)) return;
       seen.add(key);
       clips.push({ text, style });
-    }
+    });
     if (card.image) images.set(card.image.id, card.image.version);
     estimateMs += cardMs(card, input);
     index++;
   }
-  return { fromIndex, toIndex: index, clips, images, estimateMs };
+  return { fromIndex, toIndex: index, clips, files, images, estimateMs };
 }
 
 /** Whether the card at `index` lies outside `plan`, as after a swipe or a lock-screen skip past it, so it needs a new one. */

@@ -45,6 +45,8 @@ export interface AutoplayState {
   phase: AutoplayPhase;
   /** The card's texts, read in turn. */
   texts: readonly string[];
+  /** The original recording of the text at the same index, where it has one (a RedNote line's); aligned with texts. */
+  audioUrls: readonly (string | undefined)[];
   textIndex: number;
   /** Reads of the current text already finished this round, so the read under way is number repeat + 1. */
   repeat: number;
@@ -63,7 +65,7 @@ export interface AutoplayState {
 }
 
 export type AutoplayCommand =
-  | { type: 'startCard'; texts: readonly string[] }
+  | { type: 'startCard'; texts: readonly string[]; audioUrls?: readonly (string | undefined)[] }
   | { type: 'cancelCard' }
   | { type: 'pause' }
   | { type: 'resume'; clipPaused: boolean }
@@ -76,8 +78,8 @@ export type AutoplayCommand =
   | { type: 'stop' };
 
 export type AutoplayEffect =
-  /** Read `text` as turn `turn`. */
-  | { type: 'speak'; text: string; turn: number }
+  /** Read `text` as turn `turn`; `audioUrl` is its original recording, where it has one, to play before any TTS voice. */
+  | { type: 'speak'; text: string; turn: number; audioUrl?: string }
   /** The owner's stop of the read under way (which never counts as an interruption). */
   | { type: 'stopRead' }
   | { type: 'pauseClip' }
@@ -101,7 +103,7 @@ export interface AutoplayTransition {
 }
 
 export const initialAutoplayState = (mode: AutoplayMode): AutoplayState => ({
-  mode, phase: 'idle', texts: [], textIndex: 0, repeat: 0, successfulReads: 0, turn: 0, resume: null, pausedFrom: null,
+  mode, phase: 'idle', texts: [], audioUrls: [], textIndex: 0, repeat: 0, successfulReads: 0, turn: 0, resume: null, pausedFrom: null,
   pendingStep: null, endAfterRead: false,
 });
 
@@ -110,9 +112,10 @@ const unchanged = (state: AutoplayState): AutoplayTransition => ({ state, effect
 /** Read texts[textIndex] as a new turn. */
 const read = (state: AutoplayState, step: { textIndex: number; repeat: number; successfulReads: number }, effects: AutoplayEffect[]): AutoplayTransition => {
   const turn = state.turn + 1;
+  const audioUrl = state.audioUrls[step.textIndex];
   return {
     state: { ...state, ...step, phase: 'loading', turn, resume: null, pausedFrom: null, pendingStep: null },
-    effects: [...effects, { type: 'speak', text: state.texts[step.textIndex], turn }],
+    effects: [...effects, { type: 'speak', text: state.texts[step.textIndex], turn, ...(audioUrl ? { audioUrl } : {}) }],
   };
 };
 
@@ -157,7 +160,7 @@ export function reduceAutoplay(state: AutoplayState, command: AutoplayCommand): 
   switch (command.type) {
     case 'startCard': {
       // A new card always plays, though the previous one was paused: only a pause on this card holds it.
-      const fresh: AutoplayState = { ...state, texts: command.texts, textIndex: 0, repeat: 0, successfulReads: 0 };
+      const fresh: AutoplayState = { ...state, texts: command.texts, audioUrls: command.audioUrls ?? [], textIndex: 0, repeat: 0, successfulReads: 0 };
       const effects: AutoplayEffect[] = [{ type: 'stopRead' }, { type: 'cancelWait' }];
       return command.texts.length
         ? read(fresh, { textIndex: 0, repeat: 0, successfulReads: 0 }, effects)
@@ -267,8 +270,8 @@ export interface ReadHandle {
 
 export interface AutoplayDeps {
   mode: AutoplayMode;
-  /** Start reading `text`. Exactly one of the callbacks is called, unless the owner stops the read first. */
-  speak: (text: string, callbacks: { onEnd: () => void; onError: () => void; onInterrupted: (reason: InterruptReason) => void }) => ReadHandle;
+  /** Start reading `text` (with its original recording, where the effect carries one). Exactly one of the callbacks is called, unless the owner stops the read first. */
+  speak: (text: string, callbacks: { onEnd: () => void; onError: () => void; onInterrupted: (reason: InterruptReason) => void }, audioUrl?: string) => ReadHandle;
   /** Pause the read under way: the playing clip, or one still loading before it starts. */
   pauseClip: () => void;
   resumeClip: () => void;
@@ -289,7 +292,7 @@ export interface AutoplayController {
   /** Hears every change of state; the returned function stops. */
   subscribe: (listener: () => void) => () => void;
   /** Read the card on screen; `advance` moves to the next card (or ends auto-play after the last). */
-  startCard: (texts: readonly string[], advance: () => void) => void;
+  startCard: (texts: readonly string[], advance: () => void, audioUrls?: readonly (string | undefined)[]) => void;
   /** The card is leaving: stop its read or gap, without ending auto-play. */
   cancelCard: () => void;
   pause: () => void;
@@ -336,7 +339,7 @@ export function createAutoplayController(deps: AutoplayDeps): AutoplayController
           onEnd: () => ended(true),
           onError: () => ended(false),
           onInterrupted: reason => dispatch({ type: 'interrupt', turn, reason }),
-        });
+        }, effect.audioUrl);
         readHandle = handle;
         // Nothing to read (a blank text): a failed read, so the reading moves on rather than waiting for good.
         if (!handle.isActive()) queueMicrotask(() => { if (readHandle === handle) ended(false); });
@@ -381,9 +384,9 @@ export function createAutoplayController(deps: AutoplayDeps): AutoplayController
       listeners.add(listener);
       return () => { listeners.delete(listener); };
     },
-    startCard: (texts, next) => {
+    startCard: (texts, next, audioUrls) => {
       advance = next;
-      dispatch({ type: 'startCard', texts });
+      dispatch({ type: 'startCard', texts, audioUrls });
     },
     cancelCard: () => dispatch({ type: 'cancelCard' }),
     pause: () => dispatch({ type: 'pause' }),

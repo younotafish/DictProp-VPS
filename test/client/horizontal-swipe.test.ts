@@ -15,22 +15,30 @@ test('a swipe is more than 50 px sideways and half again as far sideways as up o
   assert.equal(swipeDirection(0, 0), null);
 });
 
-test('on a vocab word card\'s front a sideways swipe leaves or opens the analysis, and a vertical drag moves through the run', () => {
+test('on a vocab word card\'s front a swipe left says the word and a swipe right leaves, as on a native card with a single meaning', () => {
+  assert.equal(vocabWordTouchAction(-80, 0, false), 'pronounce');
   assert.equal(vocabWordTouchAction(80, 0, false), 'close');
-  assert.equal(vocabWordTouchAction(-80, 0, false), 'show-analysis');
-  assert.equal(vocabWordTouchAction(0, -80, false), 'next');
-  assert.equal(vocabWordTouchAction(0, 80, false), 'previous');
   assert.equal(vocabWordTouchAction(55, 0, false), null, 'sideways needs past 60 px');
-  assert.equal(vocabWordTouchAction(0, -60, false), null, 'a vertical drag needs past 60 px');
-  assert.equal(vocabWordTouchAction(40, 60, false), null, 'not mostly vertical, and not past it either');
   assert.equal(vocabWordTouchAction(90, 61, false), null, 'not mostly sideways');
 });
 
-test('on a vocab word card\'s front a finger that barely moved is a tap, the first half of a double tap', () => {
-  assert.equal(vocabWordTouchAction(10, -10, false), 'tap');
-  assert.equal(vocabWordTouchAction(-3, 2, false), 'tap');
-  assert.equal(vocabWordTouchAction(11, 0, false), null);
-  assert.equal(vocabWordTouchAction(0, 11, false), null);
+test('on a vocab word card\'s front a long vertical swipe moves through the run and a short pull down reveals the header', () => {
+  assert.equal(vocabWordTouchAction(0, -130, false), 'next');
+  assert.equal(vocabWordTouchAction(0, 130, false), 'previous');
+  assert.equal(vocabWordTouchAction(0, 80, false), 'reveal-header', 'a short pull down from the top');
+  assert.equal(vocabWordTouchAction(0, -80, false), null, 'a short pull up does nothing');
+  assert.equal(vocabWordTouchAction(0, -60, false), null, 'a vertical drag under the long-swipe length does nothing');
+  assert.equal(vocabWordTouchAction(40, 60, false), null, 'not mostly vertical, and not past it either');
+});
+
+test('on a vocab word card\'s front a finger that barely moved is a tap: in a read band it reads, in the bottom half it only pairs into a double tap', () => {
+  const tapAt = (y: number) => ({ y, viewportHeight: 800 });
+  assert.deepEqual(vocabWordTouchAction(10, -10, false, tapAt(100)), { kind: 'read-zone', zone: 0 }, 'the top quarter');
+  assert.deepEqual(vocabWordTouchAction(-3, 2, false, tapAt(300)), { kind: 'read-zone', zone: 1 }, 'the second quarter');
+  assert.equal(vocabWordTouchAction(10, -10, false, tapAt(600)), 'tap', 'the bottom half is inert');
+  assert.equal(vocabWordTouchAction(-3, 2, false), 'tap', 'no tap position given is the inert half');
+  assert.equal(vocabWordTouchAction(11, 0, false, tapAt(100)), null, 'past the tap rule it is no tap, wherever it lands');
+  assert.equal(vocabWordTouchAction(0, 11, false, tapAt(300)), null);
 });
 
 test('two taps within 320 ms and 40 px pair into a double tap; later or farther ones do not', () => {

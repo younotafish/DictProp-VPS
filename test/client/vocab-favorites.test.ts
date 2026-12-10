@@ -1,17 +1,23 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { catalogProgressKind } from '../../services/catalogProgressIdentity.ts';
+import { isCatalogFavoriteItem } from '../../services/catalogFavorites.ts';
 import { isLiveWordOrPhrase } from '../../services/items.ts';
+import { isLoopEligible, isOwnSentence } from '../../services/learningLoop/standing.ts';
 import type { VocabTheme, VocabWord } from '../../services/vocabCatalog.ts';
 import {
+  createVocabExampleFavoriteItem,
   createVocabFavoriteItem,
+  indexVocabExampleFavorites,
   indexVocabFavorites,
+  isVocabExampleFavoriteItem,
   isVocabFavoriteItem,
+  vocabExampleFavoriteItemId,
   vocabFavoriteItemId,
   vocabFavoriteSource,
 } from '../../services/vocabFavorites.ts';
 import { createVocabProgressItem, indexVocabProgress } from '../../services/vocabProgress.ts';
-import { isVocabItem, type StoredItem, type VocabCard, type WordAnalysis } from '../../types.ts';
+import { isVocabItem, type SentenceData, type StoredItem, type VocabCard, type WordAnalysis } from '../../types.ts';
 
 const SAVED_AT = 1_700_000_000_000;
 
@@ -125,4 +131,81 @@ test('a vocab favorite\'s id collides with no sentence favorite or progress id',
   assert.ok(!id.startsWith('rednote-favorite:'), 'not a red note sentence favorite');
   assert.ok(!id.startsWith('catalog-favorite:'), 'not a catalog sentence favorite');
   assert.ok(!id.startsWith('vocab-word:'), 'not a theme progress record');
+});
+
+test('a vocab example favorite is the word\'s first example as an ordinary saved sentence, under a deterministic id', () => {
+  const item = createVocabExampleFavoriteItem(theme, word, SAVED_AT);
+  assert.equal(item.type, 'sentence');
+  const data = item.data as SentenceData;
+  assert.equal(data.id, `vocab-example-favorite:${word.id}`);
+  assert.equal(data.id, vocabExampleFavoriteItemId(word.id));
+  assert.equal(data.text, analysis.examples[0], 'the first example, verbatim');
+  assert.notEqual(data.text, analysis.examples[1], 'never the second example');
+  assert.equal(data.sourceWord, 'buckle');
+  assert.equal(data.sourceSense, '主题词汇 · 衣服部件');
+  assert.equal(data.sourceSense, vocabFavoriteSource(theme));
+  assert.equal(data.vocabExampleFavoriteOf, word.id);
+  // None of the catalog fields: no catalog owns this sentence.
+  assert.equal(data.catalogKind, undefined);
+  assert.equal(data.catalogSentenceId, undefined);
+  assert.equal(data.catalogCollectionId, undefined);
+  assert.equal(data.catalogFavoriteOf, undefined);
+  assert.equal(data.catalogFavoriteKind, undefined);
+  assert.equal(data.rednoteFavoriteOf, undefined);
+  assert.equal(data.analysis, undefined, 'born without an analysis: the enrichment cycle writes it');
+  assert.equal(item.savedAt, SAVED_AT);
+  assert.equal(item.srs.id, data.id);
+  assert.equal(item.srs.type, 'sentence');
+  assert.equal(isVocabExampleFavoriteItem(item), true);
+  // Deterministic: favoriting the same word again, on any device, names the one item, not two.
+  assert.equal(createVocabExampleFavoriteItem(theme, word, SAVED_AT + 1).data.id, data.id);
+});
+
+test('a vocab example favorite joins the Sentences tab and Today\'s loop as an own sentence', () => {
+  const item = createVocabExampleFavoriteItem(theme, word, SAVED_AT);
+  assert.equal(catalogProgressKind(item), null, 'not a catalog progress record: the saved queue takes it');
+  assert.equal(isOwnSentence(item), true);
+  assert.equal(isLoopEligible(item), true, 'Today\'s units plan it with the learner\'s other sentences');
+  assert.equal(isCatalogFavoriteItem(item), false, 'no catalog favorite claims it');
+  assert.equal(isVocabFavoriteItem(item), false, 'nor does the word favorite index');
+});
+
+test('the example favorites index holds live favorites by catalog word id, and nothing else', () => {
+  const favorite = createVocabExampleFavoriteItem(theme, word, SAVED_AT);
+  const deleted: StoredItem = { ...favorite, isDeleted: true };
+  const ownSentence: StoredItem = {
+    ...favorite,
+    data: { ...(favorite.data as SentenceData), id: 'own-sentence', vocabExampleFavoriteOf: undefined },
+  };
+  const index = indexVocabExampleFavorites([favorite, deleted, ownSentence]);
+  assert.deepEqual([...index.keys()], [word.id]);
+  assert.equal(index.get(word.id), favorite);
+});
+
+test('the word favorite, the example favorite and the progress record never claim one another', () => {
+  const wordFavorite = createVocabFavoriteItem(theme, word, SAVED_AT);
+  const exampleFavorite = createVocabExampleFavoriteItem(theme, word, SAVED_AT);
+  const record = createVocabProgressItem(word);
+  const items = [wordFavorite, exampleFavorite, record];
+  assert.equal(indexVocabFavorites(items).get(word.id), wordFavorite);
+  assert.equal(indexVocabExampleFavorites(items).get(word.id), exampleFavorite);
+  assert.equal(isVocabExampleFavoriteItem(record), false, 'the progress record is no example favorite');
+  assert.equal(isVocabExampleFavoriteItem(wordFavorite), false, 'nor is the word favorite');
+  assert.equal(indexVocabProgress(items).get(word.id)?.data.id, record.data.id);
+  assert.notEqual(wordFavorite.data.id, exampleFavorite.data.id);
+  assert.notEqual(exampleFavorite.data.id, record.data.id);
+  // The enrichment cycle's saved-sentence rule, at the layer this suite can state: the item is a live,
+  // unarchived sentence with no analysis for the cycle to complete. The collector itself runs over this
+  // very shape in server/test/incremental-saved-sentences.test.ts.
+  assert.equal(exampleFavorite.isDeleted, undefined);
+  assert.equal(exampleFavorite.isArchived, undefined);
+});
+
+test('a vocab example favorite\'s id collides with no other favorite or progress id', () => {
+  const id = vocabExampleFavoriteItemId(word.id);
+  assert.ok(id.startsWith('vocab-example-favorite:'));
+  assert.ok(!id.startsWith('vocab-favorite:'), 'not the word favorite');
+  assert.ok(!id.startsWith('vocab-word:'), 'not a theme progress record');
+  assert.ok(!id.startsWith('rednote-favorite:'), 'not a red note sentence favorite');
+  assert.ok(!id.startsWith('catalog-favorite:'), 'not a catalog sentence favorite');
 });

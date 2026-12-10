@@ -448,3 +448,38 @@ test('a pause that lasts 15 minutes ends the session, though the Duration stands
   now += 1;
   assert.equal(resumed.isOver(duration), true, 'the Duration ran out');
 });
+
+test('a card’s recordings ride to the reads they belong to, and no further', () => {
+  const start = reduceAutoplay(initialAutoplayState('sentence-review'), {
+    type: 'startCard', texts: ['A.', 'B.'], audioUrls: ['/rednote-audio/x/01.mp3', undefined],
+  });
+  assert.deepEqual(start.effects, [
+    { type: 'stopRead' }, { type: 'cancelWait' },
+    { type: 'speak', text: 'A.', turn: 1, audioUrl: '/rednote-audio/x/01.mp3' },
+  ]);
+  const waited = reduceAutoplay(start.state, {
+    type: 'readEnded', turn: start.state.turn, ok: true, settings: { repeats: 1, gapMs: 1 },
+  });
+  const next = reduceAutoplay(waited.state, { type: 'gapEnded', turn: waited.state.turn });
+  assert.deepEqual(next.effects, [{ type: 'cancelWait' }, { type: 'speak', text: 'B.', turn: next.state.turn }]);
+});
+
+test('the runner hands each read the recording that belongs to its text', () => {
+  const spoken: Array<{ text: string; audioUrl?: string }> = [];
+  const controller = createAutoplayController({
+    mode: 'sentence-review',
+    speak: (text, _callbacks, audioUrl) => {
+      spoken.push({ text, audioUrl });
+      return { stop: () => {}, isActive: () => true };
+    },
+    pauseClip: () => {},
+    resumeClip: () => {},
+    playbackStatus: () => 'idle',
+    afterGap: () => () => {},
+    settings: () => ({ repeats: 1, gapMs: 1 }),
+    finish: () => {},
+  });
+  controller.startCard(['A.', 'B.'], () => {}, ['/rednote-audio/x/01.mp3', undefined]);
+  assert.deepEqual(spoken, [{ text: 'A.', audioUrl: '/rednote-audio/x/01.mp3' }]);
+  controller.stop();
+});

@@ -29,6 +29,7 @@ export function createRedNoteProgressItem(
       catalogTitle: sentence.collectionTitle,
       analysis: sentence.analysis,
       imageUrl: `/${sentence.image}`,
+      ...(sentence.audio ? { audioUrl: `/${sentence.audio}` } : {}),
     },
     savedAt,
     srs: SRSAlgorithm.createNew(id, 'sentence'),

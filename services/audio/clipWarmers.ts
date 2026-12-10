@@ -179,6 +179,23 @@ const warmIntoStorage = async (clips: Clip[], tick: () => void, signal?: AbortSi
 };
 
 /**
+ * Prefetch static audio files (a RedNote line's original recording) into the browser's HTTP cache, so a
+ * later play of the file starts at once. Fetch-only, and kept apart from the TTS warm-ups above: a line
+ * with a recording generates no TTS clip and stores none, so warming it must do neither — it only brings
+ * the file down. Best-effort, like prefetchTTS.
+ */
+export const prefetchAudioFiles = (urls: readonly string[]): Promise<void> => {
+  const unique = [...new Set(urls.filter(url => typeof url === 'string' && url.length > 0))];
+  if (!unique.length) return Promise.resolve();
+  return runPool(unique, WARM_CONCURRENCY, async (url) => {
+    try {
+      const response = await fetch(url);
+      if (response.ok) await response.blob(); // read it through, so the cache keeps the whole file
+    } catch { /* best-effort */ }
+  }).catch(() => { /* best-effort */ });
+};
+
+/**
  * Prefetch cached clips for the given texts into the device-local cache so a later tap is instant
  * (and plays through the iOS-unlocked <audio> element, avoiding the gesture-after-await problem).
  * Fetch-only — never triggers generation.

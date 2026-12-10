@@ -16,6 +16,13 @@ interface RawSentence {
   ipa: string;
   /** The frame to show beside the line, a public path under rednote/<collection id>/. */
   image: string;
+  /**
+   * The line's own recording cut from the source video, a public path under rednote-audio/<collection id>/,
+   * present only where the audio lane aligned one (content/rednote-audio-manifest.json, injected by the
+   * catalog build — fragments never carry it). Lines whose caption the catalog corrects, and lines the
+   * alignment failed, have none: they are read by the TTS voices instead.
+   */
+  audio?: string;
   /** The comic-prep panel numbers this line consolidates, for audit traceability. */
   sourcePanels: number[];
   focus: string;
@@ -51,6 +58,8 @@ export interface RedNoteSentence {
   speaker?: string;
   ipa: string;
   image: string;
+  /** The line's original recording, where it has one: a public path like `image`, played by prefixing '/'. */
+  audio?: string;
   sourcePanels: number[];
   focus: string;
   analysis: SentenceAnalysis;
@@ -100,6 +109,7 @@ function buildCatalog(source: RawCatalog): RedNoteCollection[] {
         ...(sentence.speaker ? { speaker: sentence.speaker } : {}),
         ipa: sentence.ipa,
         image: sentence.image,
+        ...(sentence.audio ? { audio: sentence.audio } : {}),
         sourcePanels: sentence.sourcePanels,
         focus: sentence.focus,
         analysis: sentence.analysis,

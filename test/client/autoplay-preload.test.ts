@@ -106,3 +106,40 @@ test('a card outside the plan needs a new one: a swipe back before it, or past i
   assert.equal(needsReplan(plan, 19), true);
   assert.equal(needsReplan(plan, 30), true);
 });
+
+test('a card’s recording is planned as a file to fetch, never as a clip to generate', () => {
+  const cards = sentences(20, index => (index === 2
+    ? { audioUrls: ['/rednote-audio/betty-ep01/03.mp3'] }
+    : {}));
+  const plan = planAutoplayPreload(review(cards, { remainingMs: 0 }));
+  assert.deepEqual(plan.files, ['/rednote-audio/betty-ep01/03.mp3']);
+  assert.ok(!plan.clips.some(clip => clip.text === cards[2].texts[0]), 'no clip of the recorded sentence');
+  assert.equal(plan.clips.length, plan.toIndex - plan.fromIndex - 1, 'every other card still plans its clip');
+});
+
+test('a card with one recorded text and one plain text plans both a file and a clip', () => {
+  const cards: PreloadCard[] = [{
+    id: 'mixed',
+    texts: ['the recorded text comes first in this card', 'the plain text comes second in this card'],
+    audioUrls: ['/rednote-audio/live-lep001/07.mp3', undefined],
+  }];
+  const plan = planAutoplayPreload(review(cards, { remainingMs: 0 }));
+  assert.deepEqual(plan.files, ['/rednote-audio/live-lep001/07.mp3']);
+  assert.deepEqual(plan.clips.map(clip => clip.text), ['the plain text comes second in this card']);
+});
+
+test('in the TTS voice source a card’s recording is not fetched: its clip is planned in the voice it will play in', () => {
+  const cards = sentences(20, index => (index === 2
+    ? { audioUrls: ['/rednote-audio/betty-ep01/03.mp3'] }
+    : {}));
+  const plan = planAutoplayPreload(review(cards, { remainingMs: 0, voiceSource: 'tts' }));
+  assert.deepEqual(plan.files, [], 'no recording is fetched');
+  assert.equal(plan.clips.length, plan.toIndex - plan.fromIndex, 'every card plans its clip, the recorded one too');
+  assert.deepEqual(
+    plan.clips.find(clip => clip.text === cards[2].texts[0]),
+    { text: cards[2].texts[0], style: 'clear' },
+    'the recorded sentence’s clip is in the current style (review plans in Clear)',
+  );
+  const original = planAutoplayPreload(review(cards, { remainingMs: 0, voiceSource: 'original' }));
+  assert.deepEqual(original.files, ['/rednote-audio/betty-ep01/03.mp3'], 'the Original source fetches the file again');
+});

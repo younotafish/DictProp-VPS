@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  ArrowLeft, Blocks, BookOpenText, Brain, Check, CheckCircle2, Compass, Hourglass, ListTree, MessagesSquare,
+  ArrowLeft, Blocks, Bookmark, BookOpenText, Brain, Check, CheckCircle2, Compass, Hourglass, ListTree, MessagesSquare,
   Sparkles, TriangleAlert, type LucideIcon,
 } from 'lucide-react';
 import type { ReviewRating, WordAmericanStatus, WordRegisterLevel } from '../types';
@@ -57,6 +57,14 @@ interface WordAnalysisViewProps {
   onBack: () => void;
   /** Rates the word (its catalog progress record, seeded by the caller when it has none yet). */
   onRate: (rating: ReviewRating) => void;
+  /** Whether the word's first example is favorited into the Sentences tab. */
+  exampleFavorite?: boolean;
+  /**
+   * Favorites the word's first example into the Sentences tab, or takes that favorite away. Only the
+   * first example carries the toggle: one sentence per word, as the learner's rule has it. Absent where
+   * the analysis is shown without the library behind it (a Notebook card's own sections).
+   */
+  onToggleExampleFavorite?: () => void;
   /** The caller's touch handlers: a sideways swipe on the analysis returns to the word's front. */
   onTouchStart?: React.TouchEventHandler<HTMLDivElement>;
   onTouchEnd?: React.TouchEventHandler<HTMLDivElement>;
@@ -67,10 +75,11 @@ interface WordAnalysisViewProps {
  * standard — the picture and the sense, the definition, its forms and word family, the two examples, its
  * origins and mnemonic, the register and American-English calls, its synonyms, antonyms and confusables,
  * the pronunciation and the usage notes — with the four ratings along the bottom and a Got it (a Good) in
- * the header, as a sentence's back has.
+ * the header, as a sentence's back has. The first example carries a favorite toggle into the Sentences
+ * tab when the caller offers one.
  */
 export const WordAnalysisView: React.FC<WordAnalysisViewProps> = ({
-  word, position, total, visible, onBack, onRate, onTouchStart, onTouchEnd,
+  word, position, total, visible, onBack, onRate, exampleFavorite, onToggleExampleFavorite, onTouchStart, onTouchEnd,
 }) => {
   const { analysis } = word;
   const status = STATUS_PRESENTATION[analysis.americanEnglish.status];
@@ -233,6 +242,18 @@ export const WordAnalysisView: React.FC<WordAnalysisViewProps> = ({
                       iconSize={15}
                       stopOnUnmount
                     />
+                    {index === 0 && onToggleExampleFavorite && (
+                      <button
+                        type="button"
+                        onClick={onToggleExampleFavorite}
+                        className={`shrink-0 rounded-full p-1.5 transition-colors ${exampleFavorite ? 'text-indigo-600 hover:bg-indigo-50' : 'text-slate-400 hover:bg-indigo-50 hover:text-indigo-600'}`}
+                        title={exampleFavorite ? 'Favorited — find it in Sentences' : 'Favorite this example into Sentences'}
+                        aria-label={exampleFavorite ? 'Remove the first example from favorites' : 'Favorite the first example'}
+                        aria-pressed={!!exampleFavorite}
+                      >
+                        <Bookmark size={15} fill={exampleFavorite ? 'currentColor' : 'none'} />
+                      </button>
+                    )}
                   </div>
                 ))}
               </div>

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { runPool } from '../server/src/shared/pool';
-import { preloadAudio } from '../services/neuralTts';
+import { prefetchAudioFiles, preloadAudio } from '../services/neuralTts';
 import { getStoredImageIds } from '../services/imageStore';
 import type { PreloadPlan } from '../services/audio/autoplayPreload';
 import { useLatest } from '../hooks/useStableValue';
@@ -22,7 +22,7 @@ const IMAGE_CONCURRENCY = 4;
 /**
  * While sentence auto-play runs, preloads the part of the list it can reach, so a poor or unstable network can't
  * interrupt it: each planned sentence's audio and timings in the voice it will play in (into IndexedDB, a few at a
- * time), and the planned cards' pictures. Best-effort and cancellable; failures still advance the progress, so it
+ * time) — a sentence with its own recording fetches that file instead — and the planned cards' pictures. Best-effort and cancellable; failures still advance the progress, so it
  * always completes. Its 'Preloading k/N' notice goes into the notice stack's progress slot (components/AppStatus),
  * and keeps its state here, so the card doesn't re-render for every clip and picture that arrives.
  */
@@ -40,11 +40,13 @@ export function SessionPreload({ active, plan, onLazyLoadImage }: SessionPreload
 
     let audioDone = 0;
     let audioTotal = 0;
+    let fileDone = 0;
+    const fileTotal = plan.files.length;
     let imageDone = 0;
     const report = () => {
       if (cancelled) return;
-      const done = audioDone + imageDone;
-      const total = audioTotal + ids.length;
+      const done = audioDone + fileDone + imageDone;
+      const total = audioTotal + fileTotal + ids.length;
       setProgress(done >= total ? null : { done, total });
     };
 
@@ -54,6 +56,11 @@ export function SessionPreload({ active, plan, onLazyLoadImage }: SessionPreload
     preloadAudio(plan.clips, (done, total) => { audioDone = done; audioTotal = total; report(); }, { intoMemory: false, signal: stop.signal })
       .catch(() => {})
       .then(() => { audioDone = audioTotal; report(); });
+
+    // Original recordings (a RedNote line's) are static files: fetched, never generated, counted with the audio.
+    if (fileTotal) {
+      void prefetchAudioFiles(plan.files).then(() => { fileDone = fileTotal; report(); });
+    }
 
     // Pictures already in IndexedDB only need an existence check (opening each would churn the memory
     // cache); the rest download a few at a time.

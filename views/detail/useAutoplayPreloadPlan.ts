@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { needsReplan, planAutoplayPreload, type PreloadCard, type PreloadPlan } from '../../services/audio/autoplayPreload';
-import { getPlaybackRate, getTtsStyle, subscribeTtsStyleChosen } from '../../services/ttsSettings';
+import {
+  getPlaybackRate, getTtsStyle, getVoiceSource, subscribeTtsStyleChosen, subscribeVoiceSourceChosen,
+} from '../../services/ttsSettings';
 import { useLatest } from '../../hooks/useStableValue';
 
 interface AutoplayPreloadPlanOptions {
@@ -21,16 +23,17 @@ interface AutoplayPreloadPlanOptions {
 
 /**
  * The part of the list sentence auto-play preloads (planAutoplayPreload), from the card on screen when it starts. It's
- * planned again when the Duration, the repeats, the interval or the speech style (a click on Natural, Clear or Casual, wherever
- * the switch is, the review popup's included) change, and when the card on screen leaves the planned cards (a swipe
- * back, or a skip past them). The style a card switches to as it comes up is part of the plan, so moving between cards
- * never replans, and neither does the voice speed, which the plan's margin absorbs until the next plan.
+ * planned again when the Duration, the repeats, the interval, the speech style or the voice source (a click on
+ * Original, Natural, Clear or Casual, wherever the switch is, the review popup's included) change, and when the card on
+ * screen leaves the planned cards (a swipe back, or a skip past them). The style a card switches to as it comes up is
+ * part of the plan, so moving between cards never replans, and neither does the voice speed, which the plan's margin
+ * absorbs until the next plan.
  */
 export function useAutoplayPreloadPlan({
   active, getCards, position, timerMinutes, repeats, gapMs, cardGapMs, remainingMs,
 }: AutoplayPreloadPlanOptions): PreloadPlan | null {
   const [plan, setPlan] = useState<PreloadPlan | null>(null);
-  // Clicks on Natural, Clear or Casual, wherever the switch is, while auto-play runs.
+  // Clicks on Original, Natural, Clear or Casual, wherever the switch is, while auto-play runs.
   const [styleChoices, setStyleChoices] = useState(0);
   const getCardsRef = useLatest(getCards);
   const remainingMsRef = useLatest(remainingMs);
@@ -42,13 +45,15 @@ export function useAutoplayPreloadPlan({
     if (fromIndex >= cards.length) return null;
     return planAutoplayPreload({
       cards, fromIndex, remainingMs: remainingMsRef.current(), repeats, gapMs, cardGapMs, rate: getPlaybackRate(),
-      currentStyle: getTtsStyle(),
+      currentStyle: getTtsStyle(), voiceSource: getVoiceSource(),
     });
   };
 
   useEffect(() => {
     if (!active) return;
-    return subscribeTtsStyleChosen(() => setStyleChoices(count => count + 1));
+    const unsubscribeStyle = subscribeTtsStyleChosen(() => setStyleChoices(count => count + 1));
+    const unsubscribeSource = subscribeVoiceSourceChosen(() => setStyleChoices(count => count + 1));
+    return () => { unsubscribeStyle(); unsubscribeSource(); };
   }, [active]);
 
   useEffect(() => {

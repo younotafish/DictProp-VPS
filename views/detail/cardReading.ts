@@ -93,5 +93,9 @@ export const preloadCards = (items: readonly StoredItem[], sentenceReview: boole
   if (!sentenceReview) return { id: item.data.id, texts: autoPlayTexts(item), image };
   const sentence = item.data as SentenceData;
   const text = stripSentenceMarkers(sentence.text || '').trim();
-  return { id: item.data.id, texts: text ? [text] : [], preferredStyle: sentence.preferredSpeechStyle, image };
+  // A sentence with its own recording (a RedNote line's) preloads the file, not a clip of it.
+  return {
+    id: item.data.id, texts: text ? [text] : [], preferredStyle: sentence.preferredSpeechStyle, image,
+    ...(text && sentence.audioUrl ? { audioUrls: [sentence.audioUrl] } : {}),
+  };
 });

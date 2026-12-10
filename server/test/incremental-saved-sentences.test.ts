@@ -341,3 +341,33 @@ test('saved-sentence publication stops after its release-creation attempts', () 
     rmSync(fixture.root, { recursive: true, force: true });
   }
 });
+
+test('a themed word\'s favorited first example is picked up as a saved sentence', () => {
+  // The shape createVocabExampleFavoriteItem (services/vocabFavorites.ts) saves, as the corpus export
+  // carries it: a live, unarchived sentence item with the word and the theme's label as its source, the
+  // marker field tying it to its catalog word, and no analysis yet. The collector's rule asks for
+  // nothing more, so the cycle enriches it as any saved sentence.
+  const favorite = {
+    type: 'sentence',
+    wasArchived: false,
+    data: {
+      id: 'vocab-example-favorite:clothing-parts:buckle',
+      text: 'The buckle snapped shut.',
+      sourceWord: 'buckle',
+      sourceSense: '主题词汇 · 衣服部件',
+      vocabExampleFavoriteOf: 'clothing-parts:buckle',
+    },
+  };
+  const enriched = {
+    type: 'sentence',
+    wasArchived: false,
+    data: { ...favorite.data, id: 'vocab-example-favorite:clothing-parts:clasp', analysis: completeAnalysis },
+  };
+  const source = collectIncompleteSavedSentences({ version: 1, exportedAt: 60, items: [favorite, enriched] }, undefined, 100);
+  assert.deepEqual(source.sentences.map(sentence => sentence.id), ['vocab-example-favorite:clothing-parts:buckle']);
+  assert.equal(source.sentences[0].text, 'The buckle snapped shut.');
+  assert.equal(source.sentences[0].sourceWord, 'buckle');
+  assert.equal(source.sentences[0].sourceSense, '主题词汇 · 衣服部件');
+  assert.equal(source.stats.savedSentences, 2);
+  assert.equal(source.stats.incompleteSentences, 1);
+});

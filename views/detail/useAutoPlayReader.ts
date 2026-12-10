@@ -42,7 +42,7 @@ interface AutoPlayReaderOptions {
   /** Sentence review's list, which bounds the lock screen's next and previous. Word cards use their groups. */
   sentenceItemsRef?: RefObject<StoredItem[] | undefined>;
   /** What to read on the card on screen, and the lock screen's title and artist for it. Read as each card starts. */
-  readCard: () => { texts: string[]; title: string; artist: string };
+  readCard: () => { texts: string[]; title: string; artist: string; audioUrls?: readonly (string | undefined)[] };
   /** A fully heard round of the sentence under review (sentence review only). */
   onRoundListened?: () => void;
   /** Hears auto-play pause and resume, and false when it stops: the countdown stands still and the button shows it. */
@@ -92,7 +92,8 @@ export function useAutoPlayReader({
     const controller = createAutoplayController({
       mode: sentenceReview ? 'sentence-review' : 'word-cards',
       // Deliberate action → allow the one-time model download.
-      speak: (text, { onEnd, onError, onInterrupted }) => speakNatural(text, { allowDownload: true, onEnd, onError, onInterrupted }),
+      speak: (text, { onEnd, onError, onInterrupted }, audioUrl) =>
+        speakNatural(text, { allowDownload: true, onEnd, onError, onInterrupted, ...(audioUrl ? { audioUrl } : {}) }),
       pauseClip: pauseCurrent,
       resumeClip: resumeCurrent,
       playbackStatus: () => getPlaybackState().status,
@@ -166,7 +167,7 @@ export function useAutoPlayReader({
 
     // In sentence mode, read this card's saved sentence; otherwise read ALL of the card's example
     // sentences (both) in turn, then advance to the next card. A new card always reads, though the last one was paused.
-    controller.startCard(card.texts, advanceCard);
+    controller.startCard(card.texts, advanceCard, card.audioUrls);
     return () => controller.cancelCard();
     // The chain reads the card's text, title and picture when it starts, and restarts only when auto-play is switched
     // or another card shows. A card that only moves (one before it left the view), a review or a refreshed copy

@@ -51,6 +51,47 @@ export const chooseTtsStyle = (value: TtsStyle) => {
   choiceListeners.forEach(callback => callback(value));
 };
 
+// ── Voice source: a sentence's own recording, or one of the TTS styles above ─────────────────────
+// A persisted GLOBAL choice, alongside the style: 'original' (the default) plays a sentence's own
+// recording where it has one (a RedNote line's clip); 'tts' reads every sentence in the style above
+// instead. It governs only sentences that carry a recording — everything else sounds the same either
+// way — and the speech engine is the one place that applies it, so every play site follows the one
+// switch (SpeechStyleToggle shows it as the Original button beside Natural, Clear and Casual).
+export type VoiceSource = 'original' | 'tts';
+const VOICE_SOURCE_KEY = 'voice_source';
+// Read like the rate below: with storage blocked, touching localStorage throws, and this runs on import.
+let voiceSource: VoiceSource = (() => {
+  try { return localStorage.getItem(VOICE_SOURCE_KEY) === 'tts' ? 'tts' : 'original'; } catch { return 'original'; }
+})();
+const voiceSourceListeners = new Set<(value: VoiceSource) => void>();
+
+export const getVoiceSource = () => voiceSource;
+export const subscribeVoiceSource = (callback: (value: VoiceSource) => void) => {
+  voiceSourceListeners.add(callback);
+  callback(voiceSource);
+  return () => { voiceSourceListeners.delete(callback); };
+};
+export const setVoiceSource = (value: VoiceSource) => {
+  if (value === voiceSource) return;
+  voiceSource = value;
+  try { localStorage.setItem(VOICE_SOURCE_KEY, value); } catch { /* best effort */ }
+  voiceSourceListeners.forEach(callback => callback(value));
+};
+
+// A source the user picks by clicking Original, or a style while Original was on (SpeechStyleToggle, wherever
+// it is), as against a programmatic setVoiceSource. Sentence auto-play plans its preload again from each one.
+const voiceSourceChoiceListeners = new Set<(value: VoiceSource) => void>();
+export const subscribeVoiceSourceChosen = (callback: (value: VoiceSource) => void) => {
+  voiceSourceChoiceListeners.add(callback);
+  return () => { voiceSourceChoiceListeners.delete(callback); };
+};
+/** Set the source the user picked: as setVoiceSource, and when it changes the source, tell subscribeVoiceSourceChosen too. */
+export const chooseVoiceSource = (value: VoiceSource) => {
+  if (value === voiceSource) return;
+  setVoiceSource(value);
+  voiceSourceChoiceListeners.forEach(callback => callback(value));
+};
+
 // ── Playback speed: adjustable voice rate for example sentences ────────────────
 // A persisted GLOBAL playback rate for the cached-clip (<audio>) path — i.e. the example-sentence
 // voice. Cached clips should play at their authored rate by default, so the default is 1.0×; it's

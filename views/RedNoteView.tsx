@@ -1,7 +1,7 @@
 import React, { Suspense, useMemo, useRef, useState } from 'react';
 import { Loader2 } from 'lucide-react';
 import type { ItemChangeRequest, ReviewRating, StoredItem } from '../types';
-import { REDNOTE_COLLECTIONS, type RedNoteCollection, type RedNoteSentence } from '../services/rednoteCatalog';
+import { REDNOTE_COLLECTIONS, type RedNoteCollection, type RedNoteSentence, type RedNoteSource } from '../services/rednoteCatalog';
 import { VOCAB_THEMES, type VocabTheme, type VocabWord } from '../services/vocabCatalog';
 import { indexRedNoteProgress } from '../services/rednoteProgress';
 import {
@@ -32,6 +32,8 @@ interface RedNoteViewProps {
   vocabFavoriteItems: StoredItem[];
   /** Favorites a themed-vocabulary word into the Notebook, or takes its favorite away (App's handler). */
   onToggleVocabFavorite: (theme: VocabTheme, word: VocabWord) => void;
+  /** Favorites a themed-vocabulary word's first example into the Sentences tab, or takes it away (App's handler). */
+  onToggleVocabExampleFavorite: (theme: VocabTheme, word: VocabWord) => void;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   findSaved?: (term: string) => StoredItem | null;
   onOpenCard?: (item: StoredItem) => void;
@@ -47,6 +49,7 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   onCommitItemChanges,
   vocabFavoriteItems,
   onToggleVocabFavorite,
+  onToggleVocabExampleFavorite,
   onScroll,
   findSaved,
   onOpenCard,
@@ -78,6 +81,9 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
   }, [vocabProgressIndex, now]);
   // Back from an episode finds the landing page scrolled where it was left.
   const landingScroll = useRef(0);
+  // And with the account folds it left open: the folds are what make the page tall, so the scroll above
+  // only lands where it was saved with them restored (RedNoteIndex's expandedMemory).
+  const expandedMemory = useRef<ReadonlySet<RedNoteSource>>(new Set());
 
   // The learner's deletions, planned here where the catalog and the items both are, and committed by the
   // shell as one undoable act each (the undo pill offers the episode or the line back).
@@ -102,6 +108,7 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
           progressItems={progressItems}
           favoriteItems={vocabFavoriteItems}
           onToggleVocabFavorite={onToggleVocabFavorite}
+          onToggleVocabExampleFavorite={onToggleVocabExampleFavorite}
           onUpdateSRS={onUpdateSRS}
           onScroll={onScroll}
           onClose={() => setVocabOpen(false)}
@@ -119,6 +126,7 @@ export const RedNoteView: React.FC<RedNoteViewProps> = ({
         onOpenCollection={setSelectedCollectionId}
         onScroll={onScroll}
         scrollMemory={landingScroll}
+        expandedMemory={expandedMemory}
         vocabEntry={vocabEntry}
         onOpenVocab={() => setVocabOpen(true)}
       />

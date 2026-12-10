@@ -119,3 +119,20 @@ test('the favorites index keys live favorites by their line, and nothing else', 
   assert.ok(!isRedNoteFavoriteItem(ordinary));
   assert.ok(!isRedNoteFavoriteItem(record));
 });
+
+test('a line’s recording rides into its progress record and its favorite, and back out of a record into a draft', () => {
+  const recorded = line({ audio: 'rednote-audio/betty-ep01/03.mp3' });
+  const record = createRedNoteProgressItem(recorded);
+  assert.equal((record.data as SentenceData).audioUrl, '/rednote-audio/betty-ep01/03.mp3');
+
+  const favorite = createRedNoteFavoriteItem(redNoteFavoriteDraft(recorded), 1234);
+  assert.equal((favorite.data as SentenceData).audioUrl, '/rednote-audio/betty-ep01/03.mp3');
+
+  const draft = redNoteFavoriteDraftFromCatalogData(record.data as SentenceData);
+  assert.equal(draft?.audioUrl, '/rednote-audio/betty-ep01/03.mp3', 'the lesson’s draft keeps the recording');
+
+  const silent = line();
+  assert.equal((createRedNoteProgressItem(silent).data as SentenceData).audioUrl, undefined);
+  assert.equal((createRedNoteFavoriteItem(redNoteFavoriteDraft(silent)).data as SentenceData).audioUrl, undefined);
+  assert.equal(redNoteFavoriteDraftFromCatalogData(createRedNoteProgressItem(silent).data as SentenceData)?.audioUrl, undefined);
+});

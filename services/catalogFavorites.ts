@@ -43,6 +43,8 @@ export interface CatalogFavoriteDraft {
   analysis?: RedNoteFavoriteDraft['analysis'];
   /** The line's picture, when its catalog carries one (RedNote frames), as the progress record's imageUrl. */
   imageUrl?: string;
+  /** The line's original recording, when it has one (RedNote lines only), as the record's audioUrl. */
+  audioUrl?: string;
 }
 
 /** A favorite's key in the favorites index: its catalog and line together, so no two catalogs ever share one. */
@@ -71,6 +73,7 @@ export function createCatalogFavoriteItem(
       sourceSense: draft.sourceSense,
       analysis: draft.analysis as RedNoteFavoriteDraft['analysis'],
       imageUrl: draft.imageUrl as string,
+      ...(draft.audioUrl ? { audioUrl: draft.audioUrl } : {}),
     }, savedAt);
   }
   const id = catalogFavoriteItemId(draft.kind, draft.catalogSentenceId);

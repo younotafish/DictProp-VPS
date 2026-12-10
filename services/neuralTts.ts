@@ -2,6 +2,11 @@
  * The speech engine: every sentence read and word pronunciation goes through here.
  *
  * A sentence (speakNatural) plays the best voice available, in this order:
+ *  0. the sentence's own recording, when the caller passes one (SpeakOptions.audioUrl — a RedNote line's
+ *     clip cut from its source video, a static file played through the shared element like any clip) and
+ *     the voice source is Original, its default (services/ttsSettings.ts): the recording is one choice
+ *     beside the TTS styles, never a replacement for them, so in the TTS source this step is skipped and
+ *     the voices below read. Only a recording that can't start falls through to the voices below;
  *  1. the server's cached MiMo clip for the current speech style. audio/clipStore.ts keeps the clips in
  *     memory and in IndexedDB (services/audioCache.ts), so each one downloads once;
  *  2. in the casual style, the clear clip, while the server generates the casual one;
@@ -22,7 +27,7 @@ import { speak as systemSpeak, cancelSpeech } from './speech';
 import { stripSentenceMarkers } from './sentenceMarkers';
 import { requestTTSGeneration } from './api/tts';
 import { warn } from './logger';
-import { getTtsStyle, getPlaybackRate, subscribeTtsStyle, type TtsStyle } from './ttsSettings';
+import { getTtsStyle, getPlaybackRate, getVoiceSource, subscribeTtsStyle, subscribeVoiceSource, type TtsStyle } from './ttsSettings';
 import { leadInSkip, startAtForOffset } from './ttsAlignment';
 import {
   reacquireClipUrl, resolvePlayableClip, resolveTimingsForPlayback, timingsInMemory, type ResolvedCachedClip,
@@ -66,7 +71,7 @@ export {
 export { setMediaMetadata, setPlaybackStateOverride, type MediaSessionHandlers } from './audio/mediaSession';
 export { primeKeepAlive, acquireKeepAlive, releaseKeepAlive, afterGap } from './audio/keepAlive';
 export { ensureTimings } from './audio/clipStore';
-export { prefetchTTS, ensureTTS, preloadAudio } from './audio/clipWarmers';
+export { prefetchTTS, ensureTTS, preloadAudio, prefetchAudioFiles } from './audio/clipWarmers';
 
 // ---------------------------------------------------------------------------
 // Public API
@@ -82,6 +87,15 @@ export interface SpeakOptions {
   /** Whether a cache miss may start the one-time Kokoro model download (never on iOS/iPadOS, and on Android only
    *  once the user agrees). Defaults to true. */
   allowDownload?: boolean;
+  /**
+   * The sentence's own recording (a same-origin public path, '/rednote-audio/…'), when it has one: in the
+   * Original voice source (the default) it plays before any TTS voice, through the shared element, so the
+   * playback rate and the speakers' state follow it as they follow a clip; in the TTS source it is not
+   * played at all, and the voices below read instead. A recording that can't start falls back to the TTS
+   * chain below; one that starts is the read. Word-level seek (speakNaturalAt) has no timings for a
+   * recording and stays with the TTS clip, whichever source is on.
+   */
+  audioUrl?: string;
   /** Start playback this many seconds into the clip (word-level seek). Cached-clip path only. */
   startAt?: number;
   /** The read reached its end. */
@@ -102,6 +116,16 @@ let activeStyle = getTtsStyle();
 subscribeTtsStyle(style => {
   if (style !== activeStyle) {
     activeStyle = style;
+    stopCurrent('style-changed');
+  }
+});
+
+// A change of voice source (Original ↔ a TTS style) ends the read under way, as a change of style does:
+// what's playing is in the source the user just left, and the screens replay it in the new one.
+let activeVoiceSource = getVoiceSource();
+subscribeVoiceSource(source => {
+  if (source !== activeVoiceSource) {
+    activeVoiceSource = source;
     stopCurrent('style-changed');
   }
 });
@@ -167,10 +191,11 @@ const readWithoutClip = async (plain: string, read: ReadContext, allowDownload: 
   await speakViaKokoro(plain, { onStart: markStart, onEnd: markEnd, onError: markError, allowDownload }, isCurrent, systemFallback);
 };
 
-/** How readText reads: from where in the clip, and whether a miss may start the Kokoro download. */
+/** How readText reads: from where in the clip, whether a miss may start the Kokoro download, and the recording to prefer. */
 interface ReadPlan {
   startAt?: number;
   allowDownload: boolean;
+  audioUrl?: string;
 }
 
 /** Read `plain` with the best voice there is (the order at the top of this file) as the request `read`, in `style`. */
@@ -196,6 +221,20 @@ const readText = async (plain: string, style: TtsStyle, read: ReadContext, plan:
   };
 
   try {
+    // 0) The sentence's own recording, when the caller passed one: a static file through the shared element,
+    // so the playback rate applies to it as it does to a clip and the speakers follow it by text. No TTS clip
+    // backs this read (activeClip cleared), so a word tap can't go seeking in a clip that isn't playing.
+    if (plan.audioUrl) {
+      activeClip = null;
+      try {
+        await playUrl(plan.audioUrl, isCurrent, { onStart: markStart, onEnd: markEnd, onError: markError });
+        return;
+      } catch {
+        if (!isCurrent()) return;
+        // The recording couldn't start (a missing or undecodable file): the voices below read instead.
+      }
+    }
+
     // 1) memory → 2) IndexedDB → 3) server, with a version-specific fallback when configured. A casual MISS queues
     // its generation but doesn't make the user wait: the (essentially always-cached) CLEAR clip plays meanwhile.
     const clip = await resolvePlayableClip(plain, style, {
@@ -231,8 +270,15 @@ export const speakNatural = (text: string, opts: SpeakOptions = {}): SpeakHandle
   const plain = stripSentenceMarkers(text).trim();
   if (!plain) return INACTIVE_HANDLE;
   const { read, handle } = beginRequest(plain, opts);
-  // Capture the style for THIS call so a mid-play toggle can't switch tracks underneath it.
-  void readText(plain, getTtsStyle(), read, { startAt: opts.startAt, allowDownload: opts.allowDownload ?? true });
+  // Capture the style for THIS call so a mid-play toggle can't switch tracks underneath it. The recording
+  // is offered only in the Original voice source: in the TTS source the caller's audioUrl is dropped here,
+  // the one place every play site passes through, so no caller can be preempted by a recording the user
+  // has switched away from.
+  void readText(plain, getTtsStyle(), read, {
+    startAt: opts.startAt,
+    allowDownload: opts.allowDownload ?? true,
+    ...(opts.audioUrl && getVoiceSource() === 'original' ? { audioUrl: opts.audioUrl } : {}),
+  });
   return handle;
 };
 

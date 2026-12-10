@@ -13,9 +13,9 @@ import { connectedSpeechIpa } from '../../services/sentencePronunciation';
 import { useKeyboardNavigation, useWheelNavigation } from '../../hooks/useKeyboardNavigation';
 import { useWarmImages } from '../../hooks/useWarmImages';
 import { useLatest } from '../../hooks/useStableValue';
-import { ensureTimings, prefetchTTS, preloadAudio, speakNatural, stopCurrent, type PlaybackState } from '../../services/neuralTts';
+import { ensureTimings, prefetchAudioFiles, prefetchTTS, preloadAudio, speakNatural, stopCurrent, type PlaybackState } from '../../services/neuralTts';
 import { styleChangeReplay } from '../../services/audio/playbackToggle';
-import { getTtsStyle, setTtsStyle, type TtsStyle } from '../../services/ttsSettings';
+import { getTtsStyle, setTtsStyle, type TtsStyle, type VoiceSource } from '../../services/ttsSettings';
 import { stripSentenceMarkers } from '../../services/sentenceMarkers';
 import { normalizeSentenceIdentity } from '../../services/sentenceIdentity';
 import { endLesson, noteLessonSentence } from '../../services/lessonTrail';
@@ -42,7 +42,7 @@ import { useCardNavigation } from './useCardNavigation';
 import { useCommandKeyHeld } from './useCommandKeyHeld';
 import { useAutoPlay } from './useAutoPlay';
 import { useAutoPlayReader, type AutoPlayReaderControls } from './useAutoPlayReader';
-import { useSpeechStyle } from './useSpeechStyle';
+import { useSpeechStyle, useVoiceSource } from './useSpeechStyle';
 import { useRememberToast } from './useRememberToast';
 import { holdsSavedSentence, useSavedSentenceIndex } from './useSavedSentenceIndex';
 import { useSentenceEnrichment } from './useSentenceEnrichment';
@@ -131,6 +131,7 @@ export function SentenceReviewView({
   } = useAutoPlay();
   const [showSentenceAutoPlayPanel, setShowSentenceAutoPlayPanel] = useState(false);
   const speechStyle = useSpeechStyle();
+  const voiceSource = useVoiceSource();
   const { toast, tryRemember, showRemembered } = useRememberToast();
 
   const savedSentenceItemsRef = useLatest(savedSentenceItems);
@@ -332,31 +333,42 @@ export function SentenceReviewView({
   // Warm the CURRENT sentence's audio + word timings so a double-click / Enter seek is reliable.
   // ensureTimings also kicks off background generation if this sentence has no timings yet (whisper
   // cold-start is ~a minute) so they're ready by the time the user goes to seek.
+  // A sentence with its own recording (a RedNote line's) warms the file instead, in the Original voice
+  // source: it plays the recording, so no TTS clip is fetched or generated for it, and no timings are
+  // chased for a clip it won't use. In the TTS source the recording is not played, so the clip and its
+  // timings are warmed like any other sentence's.
+  const currentAudioUrl = (currentSentence?.data as SentenceData | undefined)?.audioUrl;
   useEffect(() => {
-    if (currentSentenceText) {
-      prefetchTTS([currentSentenceText]);
-      ensureTimings(currentSentenceText);
-    }
-  }, [currentSentenceText, speechStyle]);
+    if (!currentSentenceText) return;
+    if (currentAudioUrl && voiceSource === 'original') { prefetchAudioFiles([currentAudioUrl]); return; }
+    prefetchTTS([currentSentenceText]);
+    ensureTimings(currentSentenceText);
+  }, [currentSentenceText, currentAudioUrl, speechStyle, voiceSource]);
 
   // Aggressively stage the next five sentence cards while the learner is reading the current one, each in the voice it
   // will play in: its own, else the one the sentence before it leaves (as the style effect above sets them).
   // Audio (including word timings) is persisted in the dedicated IDB cache; their pictures are warmed below.
+  // A card with its own recording stages the file instead of a TTS clip in the Original source, as the
+  // current one does above; in the TTS source its clip is staged like any other's.
   useEffect(() => {
     if (sentencePreloadWindow.length <= 1) return;
     let style = getTtsStyle();
-    const entries = sentencePreloadWindow.slice(1).flatMap((item) => {
+    const entries: { text: string; style: TtsStyle }[] = [];
+    const files: string[] = [];
+    for (const item of sentencePreloadWindow.slice(1)) {
       const sentence = item.data as SentenceData;
       style = sentence.preferredSpeechStyle ?? style;
-      return sentence.text ? [{ text: sentence.text, style }] : [];
-    });
-    const warm = () => { void preloadAudio(entries); };
+      if (!sentence.text) continue;
+      if (sentence.audioUrl && voiceSource === 'original') files.push(sentence.audioUrl);
+      else entries.push({ text: sentence.text, style });
+    }
+    const warm = () => { void preloadAudio(entries); prefetchAudioFiles(files); };
     warm();
     // A failed warm-up is retried as soon as a flaky connection comes back, even if the learner has
     // stayed on the same sentence throughout the outage.
     window.addEventListener('online', warm);
     return () => window.removeEventListener('online', warm);
-  }, [sentencePreloadWindow, speechStyle]);
+  }, [sentencePreloadWindow, speechStyle, voiceSource]);
 
   // The next five sentences, whose pictures are decoded ahead so each paints on its first frame.
   const upcomingItems = useMemo(() => sentencePreloadWindow.slice(1), [sentencePreloadWindow]);
@@ -372,7 +384,7 @@ export function SentenceReviewView({
   }, [isSentenceAutoPlaying, toggleSentenceAutoPlay]);
 
   // What sentence auto-play preloads (see SessionPreload): the sentences it can reach in the time left, from the one on
-  // screen, in the voices they'll play in, and their pictures. A click on Natural, Clear or Casual plans the voices again.
+  // screen, in the voices they'll play in, and their pictures. A click on Original, Natural, Clear or Casual plans them again.
   const preloadPlan = useAutoplayPreloadPlan({
     active: isSentenceAutoPlaying,
     getCards: () => preloadCards(sentenceItemsRef.current ?? [], true),
@@ -414,6 +426,7 @@ export function SentenceReviewView({
       texts: [stripSentenceMarkers(currentSentenceText)].filter(Boolean),
       title: stripSentenceMarkers(currentSentenceText || ''),
       artist: (currentSentence?.data as SentenceData)?.sourceWord || 'DictProp',
+      audioUrls: [(currentSentence?.data as SentenceData)?.audioUrl],
     }),
     onRoundListened: noteListened,
     onPausedChange: setSentenceAutoPlayPaused,
@@ -425,6 +438,7 @@ export function SentenceReviewView({
   // Natural, Clear or Casual, clicked: auto-play reads its sentence again in the new voice, keeping its count of repeats (paused,
   // it stays paused); otherwise what was playing or loading starts again from the top in the new voice. The engine
   // has already stopped it; a programmatic change of style (moving to a sentence with its own voice) never replays.
+  // The replay passes no recording: the click chose a TTS style, so the sentence is read in it.
   const handleStyleClicked = useCallback((_style: TtsStyle, before: PlaybackState) => {
     if (isSentenceAutoPlayingRef.current) { autoPlayReader.restartRead(); return; }
     if (styleChangeReplay(before.status) !== 'replay' || !before.text) return;
@@ -432,6 +446,20 @@ export function SentenceReviewView({
     const shown = sentence ? stripSentenceMarkers((sentence.data as SentenceData).text || '').trim() : '';
     if (sentence && before.text === shown) speakNatural(shown, { allowDownload: true, onEnd: () => noteListened(sentence.data.id) });
     else speakNatural(before.text, { allowDownload: true }); // one of the source card's examples (Cmd/Ctrl+1–4)
+  }, [isSentenceAutoPlayingRef, autoPlayReader, noteListened]);
+
+  // Original, clicked: the same again, in the sentence's own recording — auto-play reads its sentence
+  // again (its reader passes the recording, which the engine now takes), and a read under way starts
+  // again from the top, the current sentence with its recording, so it is heard as the original it is.
+  const handleSourceClicked = useCallback((_source: VoiceSource, before: PlaybackState) => {
+    if (isSentenceAutoPlayingRef.current) { autoPlayReader.restartRead(); return; }
+    if (styleChangeReplay(before.status) !== 'replay' || !before.text) return;
+    const sentence = currentSentenceRef.current;
+    const shown = sentence ? stripSentenceMarkers((sentence.data as SentenceData).text || '').trim() : '';
+    if (sentence && before.text === shown) {
+      const audioUrl = (sentence.data as SentenceData).audioUrl;
+      speakNatural(shown, { allowDownload: true, ...(audioUrl ? { audioUrl } : {}), onEnd: () => noteListened(sentence.data.id) });
+    } else speakNatural(before.text, { allowDownload: true }); // one of the source card's examples (Cmd/Ctrl+1–4)
   }, [isSentenceAutoPlayingRef, autoPlayReader, noteListened]);
 
   // Fresh ref to the source card so the Cmd/Ctrl+1–4 readers read current data without re-subscribing.
@@ -725,6 +753,7 @@ export function SentenceReviewView({
       <SentencePlaybackControls
         onSpeechStyleChange={rememberCurrentSentenceSpeechStyle}
         onStyleClicked={handleStyleClicked}
+        onSourceClicked={handleSourceClicked}
         autoPlaying={isSentenceAutoPlaying}
         paused={sentenceAutoPlayPaused}
         onSettingsButton={handleSentenceSettingsButton}

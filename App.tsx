@@ -38,7 +38,7 @@ import {
   catalogFavoriteDraftFromCatalogData, catalogFavoriteKey, createCatalogFavoriteItem, indexCatalogFavorites,
   realLifeFavoriteDraft, redNoteCatalogFavoriteDraft, type CatalogFavoriteDraft,
 } from './services/catalogFavorites';
-import { createVocabFavoriteItem, indexVocabFavorites } from './services/vocabFavorites';
+import { createVocabFavoriteItem, createVocabExampleFavoriteItem, indexVocabExampleFavorites, indexVocabFavorites } from './services/vocabFavorites';
 import type { RedNoteSentence } from './services/rednoteCatalog';
 import type { RealLifeSentence } from './services/realLifeCatalog';
 import type { VocabTheme, VocabWord } from './services/vocabCatalog';
@@ -219,6 +219,14 @@ function SignedInApp({ user }: { user: AuthUser }) {
     const existing = indexVocabFavorites(latestItemsRef.current).get(word.id);
     if (existing) void handleDelete(existing.data.id);
     else handleSave(createVocabFavoriteItem(theme, word));
+  }, [latestItemsRef, handleDelete, handleSave]);
+  // Vocab example favorites: the word's first example as the learner's own sentence in the Sentences tab
+  // (services/vocabFavorites.ts), toggled the same way — the delete's undo covers taking one away, and
+  // neither the word favorite nor the word's theme progress record is the item either way.
+  const handleToggleVocabExampleFavorite = useCallback((theme: VocabTheme, word: VocabWord) => {
+    const existing = indexVocabExampleFavorites(latestItemsRef.current).get(word.id);
+    if (existing) void handleDelete(existing.data.id);
+    else handleSave(createVocabExampleFavoriteItem(theme, word));
   }, [latestItemsRef, handleDelete, handleSave]);
   const { batchImportProgress, batchImportRunning, handleBatchImport, stopBatchImport } = useBatchImport(library, jobs, actions, speech);
   // A job result's Retry: a batch import's failed words imported again, or the speech sweep started again.
@@ -518,6 +526,7 @@ function SignedInApp({ user }: { user: AuthUser }) {
             onCommitItemChanges={commitItemChanges}
             vocabFavoriteItems={libraryWords}
             onToggleVocabFavorite={handleToggleVocabFavorite}
+            onToggleVocabExampleFavorite={handleToggleVocabExampleFavorite}
           />
         </TabScreen>
       </main>

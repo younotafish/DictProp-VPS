@@ -2,14 +2,16 @@ import { ClipboardPaste, Image as ImageIcon, ImagePlus, Pause, Play, Settings2, 
 import { SpeechStyleToggle } from '../../components/SpeechStyleToggle';
 import { PlaybackSpeedToggle } from '../../components/PlaybackSpeedToggle';
 import { AutoPlayCountdown } from '../../components/AutoPlayCountdown';
-import type { TtsStyle } from '../../services/ttsSettings';
+import type { TtsStyle, VoiceSource } from '../../services/ttsSettings';
 import type { PlaybackState } from '../../services/neuralTts';
 
 interface SentencePlaybackControlsProps {
   /** Natural, Clear or Casual, remembered on the sentence under review. */
   onSpeechStyleChange: (style: TtsStyle) => void;
-  /** A click that changed the style, with what was playing before it, inside the click (see SpeechStyleToggle). */
+  /** A click that changed the style (or the source, away from Original), with what was playing before it, inside the click (see SpeechStyleToggle). */
   onStyleClicked?: (style: TtsStyle, before: PlaybackState) => void;
+  /** A click on Original that changed the source, with what was playing before it, inside the click (see SpeechStyleToggle). */
+  onSourceClicked?: (source: VoiceSource, before: PlaybackState) => void;
   autoPlaying: boolean;
   /** Auto-play is paused (something else spoke, or a pause control): the panel offers Resume. */
   paused?: boolean;
@@ -44,14 +46,14 @@ const SECTION_LABEL = 'text-[11px] font-semibold uppercase tracking-wide text-sl
 const CELL = 'min-w-0 rounded-lg bg-slate-100 px-2 py-2 text-center text-xs font-semibold text-slate-600 hover:bg-slate-200';
 
 /**
- * Sentence review's one floating settings button and its panel: the voice (Natural, Clear, Casual) and its speed,
+ * Sentence review's one floating settings button and its panel: the voice (Original, Natural, Clear, Casual) and its speed,
  * auto-play (Start, or Resume and Stop, and its Duration, Repeats and Interval), and the sentence's picture. A tap on
  * the button only opens or closes the panel; it never starts auto-play. While auto-play runs the button is green.
  * The 44 px button sits 4 px above the lesson row's buttons and tops out 8 px below the notices and the search button,
  * and the panel opens above the search button, at any safe-area inset (test/client/card-float-geometry.test.ts).
  */
 export function SentencePlaybackControls({
-  onSpeechStyleChange, onStyleClicked, autoPlaying, paused = false, onSettingsButton, showPanel, onClosePanel, onStart,
+  onSpeechStyleChange, onStyleClicked, onSourceClicked, autoPlaying, paused = false, onSettingsButton, showPanel, onClosePanel, onStart,
   onResume, countdownStartedAt, countdownFrozenMs = null, timerMinutes, onCycleTimer, repeats, onCycleRepeats, gap,
   onCycleGap, onStop, onAttachImage, onPasteImage, hasImage = false,
 }: SentencePlaybackControlsProps) {
@@ -72,7 +74,7 @@ export function SentencePlaybackControls({
             <div className="mb-3">
               <div className={`${SECTION_LABEL} mb-1.5`}>Voice</div>
               <div className="flex items-center justify-between gap-2">
-                <SpeechStyleToggle className="shrink-0 border border-slate-200" onChange={onSpeechStyleChange} onStyleClicked={onStyleClicked} />
+                <SpeechStyleToggle className="shrink-0 border border-slate-200" onChange={onSpeechStyleChange} onStyleClicked={onStyleClicked} onSourceClicked={onSourceClicked} />
                 <PlaybackSpeedToggle className="bg-slate-100" />
               </div>
             </div>

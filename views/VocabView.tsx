@@ -2,7 +2,7 @@ import React, { useCallback, useMemo, useRef, useState } from 'react';
 import type { ReviewRating, StoredItem } from '../types';
 import { VOCAB_THEMES, type VocabTheme, type VocabWord } from '../services/vocabCatalog';
 import { createVocabProgressItem, indexVocabProgress } from '../services/vocabProgress';
-import { indexVocabFavorites } from '../services/vocabFavorites';
+import { indexVocabExampleFavorites, indexVocabFavorites } from '../services/vocabFavorites';
 import { catalogProgressItemId } from '../services/catalogProgressIdentity';
 import { useNow } from '../hooks/useNow';
 import { VocabIndex } from './reading/VocabIndex';
@@ -16,6 +16,8 @@ interface VocabViewProps {
   favoriteItems: StoredItem[];
   /** Favorites a word into the Notebook, or takes its favorite away (App's handler). */
   onToggleVocabFavorite: (theme: VocabTheme, word: VocabWord) => void;
+  /** Favorites a word's first example into the Sentences tab, or takes that favorite away (App's handler). */
+  onToggleVocabExampleFavorite: (theme: VocabTheme, word: VocabWord) => void;
   onUpdateSRS: (itemId: string, rating?: ReviewRating, context?: { seedItem?: StoredItem }) => Promise<boolean>;
   onScroll: (event: React.UIEvent<HTMLElement>) => void;
   /** Back to the RedNote index, whose entry card opened this section. */
@@ -35,7 +37,7 @@ interface VocabReview {
  * card, catalog and all.
  */
 export const VocabView: React.FC<VocabViewProps> = ({
-  progressItems, favoriteItems, onToggleVocabFavorite, onUpdateSRS, onScroll, onClose,
+  progressItems, favoriteItems, onToggleVocabFavorite, onToggleVocabExampleFavorite, onUpdateSRS, onScroll, onClose,
 }) => {
   const [selectedThemeId, setSelectedThemeId] = useState<string | null>(null);
   const [review, setReview] = useState<VocabReview | null>(null);
@@ -46,6 +48,10 @@ export const VocabView: React.FC<VocabViewProps> = ({
   // The favorites live in the Notebook (they are ordinary vocab cards), indexed by their catalog word.
   const favorites = useMemo(() => indexVocabFavorites(favoriteItems), [favoriteItems]);
   const favoriteIds = useMemo(() => new Set(favorites.keys()), [favorites]);
+  // The example favorites live in the Sentences tab (they are ordinary saved sentences), among the same
+  // sentence items the progress index reads, indexed by their catalog word the same way.
+  const exampleFavorites = useMemo(() => indexVocabExampleFavorites(progressItems), [progressItems]);
+  const exampleFavoriteIds = useMemo(() => new Set(exampleFavorites.keys()), [exampleFavorites]);
   // Back from a theme finds the landing page scrolled where it was left.
   const landingScroll = useRef(0);
 
@@ -89,6 +95,8 @@ export const VocabView: React.FC<VocabViewProps> = ({
           progressIndex={progressIndex}
           favoriteIds={favoriteIds}
           onToggleFavorite={word => onToggleVocabFavorite(review.theme, word)}
+          exampleFavoriteIds={exampleFavoriteIds}
+          onToggleExampleFavorite={word => onToggleVocabExampleFavorite(review.theme, word)}
           onRate={rateWord}
           onClose={() => setReview(null)}
         />

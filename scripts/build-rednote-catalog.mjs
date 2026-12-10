@@ -9,6 +9,13 @@
 // fastIpa, and the sentence's frame must exist under public/. Any failure names the collection and the sentence
 // and stops the merge without writing the catalog.
 //
+// Original audio is validated the same way, against content/rednote-audio-manifest.json (the audio lane's
+// accounting, made by scripts/build-rednote-audio-manifest.mjs — the single source of truth for which lines
+// have a clip). A line the manifest calls 'ok' must have its clip at public/rednote-audio/<collection>/<line>.mp3
+// and gains the catalog's `audio` field here (fragments never carry it); a line with any other status
+// ('excluded-sourceText', 'align-failed') must have neither clip nor field, a clip with no 'ok' line behind it
+// fails, and so does a line or a manifest entry either side doesn't know. Any mismatch stops the merge.
+//
 // Usage: node scripts/build-rednote-catalog.mjs
 import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
@@ -22,9 +29,27 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const sourceDir = join(root, 'content', 'rednote-source');
 const publicDir = join(root, 'public');
 const outFile = join(root, 'content', 'rednote-catalog.json');
+const audioManifestFile = join(root, 'content', 'rednote-audio-manifest.json');
+const audioDir = join(publicDir, 'rednote-audio');
 
 const problems = [];
 const fail = (where, what) => problems.push(`${where}: ${what}`);
+
+let audioManifest;
+try {
+  audioManifest = JSON.parse(readFileSync(audioManifestFile, 'utf8'));
+  if (audioManifest?.version !== 1 || typeof audioManifest.collections !== 'object' || audioManifest.collections === null) {
+    throw new Error('not a version 1 manifest with collections');
+  }
+} catch (error) {
+  console.error(`build-rednote-catalog: cannot use content/rednote-audio-manifest.json (${error.message}) — catalog NOT written`);
+  process.exit(1);
+}
+/** Manifest entries accounted for by a fragment sentence, as '<collection id>/<sentence id>'. */
+const audioAccounted = new Set();
+/** Clips the catalog must carry, as '<collection id>/<sentence id>.mp3' under public/rednote-audio/. */
+const audioExpectedFiles = new Set();
+const audioCounts = { ok: 0, 'excluded-sourceText': 0, 'align-failed': 0 };
 
 const files = existsSync(sourceDir)
   ? readdirSync(sourceDir).filter(name => name.endsWith('.json')).sort()
@@ -70,11 +95,40 @@ for (const file of files) {
   }
 
   const sentenceIds = new Set();
+  /** This collection's clips, by sentence id: the catalog sentence gains the path as its `audio` field. */
+  const audioBySentence = new Map();
+  const manifestCollection = audioManifest.collections[id];
+  if (!manifestCollection) fail(where, `audio manifest has no collection ${id}`);
   collection.sentences.forEach((sentence, index) => {
     const at = `${where} sentence ${sentence?.id ?? `#${index + 1}`}`;
     if (!sentence?.id || typeof sentence.id !== 'string') { fail(at, 'sentence has no id'); return; }
     if (sentenceIds.has(sentence.id)) fail(at, `duplicate sentence id ${sentence.id}`);
     sentenceIds.add(sentence.id);
+    // Original audio, from the manifest alone (see the header): 'ok' → clip on disk and catalog field;
+    // any other status → neither. A fragment carrying its own `audio` would fork that truth, so it fails.
+    if ('audio' in sentence) fail(at, 'fragment sentence carries its own audio field; the audio manifest is the only source');
+    const audioEntry = manifestCollection?.sentences?.[sentence.id];
+    if (!audioEntry) {
+      fail(at, `audio manifest has no entry for ${id}/${sentence.id}`);
+    } else {
+      audioAccounted.add(`${id}/${sentence.id}`);
+      if (audioEntry.status === 'ok') {
+        audioCounts.ok += 1;
+        audioExpectedFiles.add(`${id}/${sentence.id}.mp3`);
+        if (!existsSync(join(audioDir, id, `${sentence.id}.mp3`))) {
+          fail(at, `audio manifest says ok but the clip is missing: public/rednote-audio/${id}/${sentence.id}.mp3`);
+        } else {
+          audioBySentence.set(sentence.id, `rednote-audio/${id}/${sentence.id}.mp3`);
+        }
+      } else if (audioEntry.status === 'excluded-sourceText' || audioEntry.status === 'align-failed') {
+        audioCounts[audioEntry.status] += 1;
+        if (existsSync(join(audioDir, id, `${sentence.id}.mp3`))) {
+          fail(at, `audio manifest says ${audioEntry.status} but a clip exists: public/rednote-audio/${id}/${sentence.id}.mp3`);
+        }
+      } else {
+        fail(at, `audio manifest has unknown status ${JSON.stringify(audioEntry.status)}`);
+      }
+    }
     if (typeof sentence.text !== 'string' || sentence.text.trim().length === 0) { fail(at, 'text is empty'); return; }
     if (typeof sentence.focus !== 'string' ||
         !sentence.text.toLocaleLowerCase('en-US').includes(sentence.focus.toLocaleLowerCase('en-US'))) {
@@ -107,7 +161,38 @@ for (const file of files) {
     }
   });
 
-  collections.push(collection);
+  collections.push({
+    ...collection,
+    sentences: collection.sentences.map(sentence =>
+      audioBySentence.has(sentence.id) ? { ...sentence, audio: audioBySentence.get(sentence.id) } : sentence),
+  });
+}
+
+// The manifest's side of the accounting: every entry must have met its fragment sentence above, and every
+// clip on disk must be one an 'ok' entry expects — a leftover from a removed line fails like a missing one.
+for (const [collectionId, manifestCollection] of Object.entries(audioManifest.collections)) {
+  for (const sentenceId of Object.keys(manifestCollection.sentences ?? {})) {
+    if (!audioAccounted.has(`${collectionId}/${sentenceId}`)) {
+      fail('content/rednote-audio-manifest.json', `entry ${collectionId}/${sentenceId} has no fragment sentence`);
+    }
+  }
+}
+if (existsSync(audioDir)) {
+  for (const entry of readdirSync(audioDir, { withFileTypes: true })) {
+    if (!entry.isDirectory()) { fail('public/rednote-audio', `unexpected entry ${entry.name}`); continue; }
+    for (const file of readdirSync(join(audioDir, entry.name))) {
+      if (!audioExpectedFiles.has(`${entry.name}/${file}`)) {
+        fail('public/rednote-audio', `clip with no ok line behind it: ${entry.name}/${file}`);
+      }
+    }
+  }
+}
+const manifestTotals = audioManifest.totals ?? {};
+if (manifestTotals.ok !== audioCounts.ok ||
+    manifestTotals['excluded-sourceText'] !== audioCounts['excluded-sourceText'] ||
+    manifestTotals['align-failed'] !== audioCounts['align-failed']) {
+  fail('content/rednote-audio-manifest.json',
+    `totals disagree with the catalog: manifest ${JSON.stringify(manifestTotals)} vs counted ${JSON.stringify(audioCounts)}`);
 }
 
 if (problems.length > 0) {
@@ -126,6 +211,7 @@ const catalog = { version: 1, collections };
 writeFileSync(outFile, `${JSON.stringify(catalog, null, 2)}\n`);
 const sentenceCount = collections.reduce((total, collection) => total + collection.sentences.length, 0);
 console.log(`build-rednote-catalog: wrote content/rednote-catalog.json — ${collections.length} collection(s), ${sentenceCount} sentence(s)`);
+console.log(`  original audio: ${audioCounts.ok} with clip, ${audioCounts['excluded-sourceText']} excluded-sourceText, ${audioCounts['align-failed']} align-failed (manifest totals agree)`);
 for (const collection of collections) {
   console.log(`  ${collection.id} (${collection.source}): ${collection.sentences.length} sentence(s)`);
 }

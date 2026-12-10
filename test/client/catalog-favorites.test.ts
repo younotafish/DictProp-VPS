@@ -93,6 +93,18 @@ test('a red note favorite made through the catalog service is the shipped favori
   assert.equal(isCatalogFavoriteItem(viaCatalog), true);
 });
 
+test('a red note favorite made through the catalog service carries its line’s recording', () => {
+  const recorded = REDNOTE_COLLECTIONS[0].sentences.find(sentence => sentence.audio);
+  assert.ok(recorded?.audio, 'the first episode has a recorded line');
+  const item = createCatalogFavoriteItem({ kind: 'rednote', ...redNoteFavoriteDraft(recorded) }, SAVED_AT);
+  assert.equal((item.data as SentenceData).audioUrl, `/${recorded.audio}`);
+
+  const silent = REDNOTE_COLLECTIONS[0].sentences.find(sentence => !sentence.audio);
+  assert.ok(silent, 'the first episode also has a line with no recording');
+  const silentItem = createCatalogFavoriteItem({ kind: 'rednote', ...redNoteFavoriteDraft(silent) }, SAVED_AT);
+  assert.equal((silentItem.data as SentenceData).audioUrl, undefined);
+});
+
 test('the review toggle rebuilds the draft from a catalog progress record, for every kind', () => {
   const realLifeRecord = createRealLifeProgressItem(line, 1);
   const realLifeDraft = catalogFavoriteDraftFromCatalogData(realLifeRecord.data as SentenceData);

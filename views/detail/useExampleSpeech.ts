@@ -9,8 +9,10 @@ import { exampleAt, readableExamples } from './cardReading';
  * Reads sentences one after another with a short breath between, or, when one of them is the clip already active,
  * follows the speaker's rule: pause it, resume it, leave it loading, or once 85% of it has played start the run again
  * from the first sentence. Other speech or a move to another card ends the run. `onRead` follows each finished read.
+ * `audioUrls`, where given, aligns with `sentences`: a sentence with one (a RedNote line's own recording) plays it
+ * before any TTS voice.
  */
-export function readInTurnOrToggle(sentences: string[], stopAutoPlay: () => void, onRead?: () => void) {
+export function readInTurnOrToggle(sentences: string[], stopAutoPlay: () => void, onRead?: () => void, audioUrls?: readonly (string | undefined)[]) {
   const pb = getPlaybackState();
   if (pb.text && sentences.includes(pb.text)) {
     switch (toggleActionFor(pb, pb.text, getPlaybackProgress(), { onLoading: 'ignore', restartNearEnd: true })) {
@@ -27,9 +29,12 @@ export function readInTurnOrToggle(sentences: string[], stopAutoPlay: () => void
   const playNext = () => {
     if (idx >= sentences.length) return;
     if (handle && !handle.isActive()) return; // superseded by other speech / navigation → stop the chain
-    const s = sentences[idx++];
+    const index = idx++;
+    const s = sentences[index];
+    const audioUrl = audioUrls?.[index];
     handle = speakNatural(s, {
       allowDownload: true,
+      ...(audioUrl ? { audioUrl } : {}),
       onEnd: () => {
         onRead?.();
         setTimeout(playNext, 400);               // small breath between the two sentences

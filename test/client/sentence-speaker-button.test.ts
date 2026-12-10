@@ -64,6 +64,10 @@ test('the props for other owners (onToggle, stopOnUnmount, onPlaybackStart) leav
   assert.equal(render(SENTENCE, { tone: 'light' }), plain, 'light is the default tone');
 });
 
+test('an original recording (audioUrl) leaves the markup as it was: it only chooses what a click plays', () => {
+  assert.equal(render(SENTENCE, { audioUrl: '/rednote-audio/betty-ep01/01.mp3' }), render(SENTENCE));
+});
+
 test('the dark tone draws the icon white in every state, for a dark button the caller styles', async () => {
   const dark = (props: ButtonProps = {}) => render(SENTENCE, { tone: 'dark', iconSize: 26, className: 'w-16 h-16 rounded-full bg-slate-900', ...props });
   let markup = dark();

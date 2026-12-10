@@ -17,6 +17,12 @@ import { stripSentenceMarkers } from '../services/sentenceMarkers';
 interface Props {
   /** The example sentence (may contain {{…}}/[[…]] markers — they're stripped before speaking). */
   text: string;
+  /**
+   * The sentence's own recording (a RedNote line's, cut from its video), when it has one: in the Original
+   * voice source (the default) it plays before any TTS voice, and a recording that can't start falls back
+   * to them; in the TTS source the engine reads the sentence instead (services/neuralTts.ts).
+   */
+  audioUrl?: string;
   className?: string;
   iconSize?: number;
   /** Called only after playback reaches the end successfully, never on pause/cancel/error. */
@@ -45,7 +51,7 @@ interface Props {
  * click itself (onToggle).
  */
 export const SentenceSpeakerButton: React.FC<Props> = ({
-  text, className = '', iconSize = 14, onComplete, onToggle, stopOnUnmount = true, onPlaybackStart,
+  text, audioUrl, className = '', iconSize = 14, onComplete, onToggle, stopOnUnmount = true, onPlaybackStart,
   tone = 'light',
 }) => {
   const plain = useMemo(() => stripSentenceMarkers(text || '').trim(), [text]);
@@ -63,10 +69,10 @@ export const SentenceSpeakerButton: React.FC<Props> = ({
   const label = isLoading ? 'Loading natural voice' : !isPlaying ? 'Listen to this sentence' : isPaused ? 'Resume' : 'Pause';
 
   const start = useCallback(() => {
-    const handle = speakNatural(plain, { allowDownload: true, onEnd: onComplete });
+    const handle = speakNatural(plain, { allowDownload: true, onEnd: onComplete, ...(audioUrl ? { audioUrl } : {}) });
     playbackHandleRef.current = handle;
     onPlaybackStart?.(handle);
-  }, [plain, onComplete, onPlaybackStart]);
+  }, [plain, onComplete, onPlaybackStart, audioUrl]);
 
   const handleClick = useCallback((e: React.MouseEvent) => {
     e.stopPropagation();

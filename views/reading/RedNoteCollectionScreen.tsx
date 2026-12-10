@@ -156,6 +156,7 @@ export const RedNoteSentenceRow = React.memo(function RedNoteSentenceRow({
                 )}
                 <SentenceSpeakerButton
                   text={sentence.text}
+                  audioUrl={sentence.audio ? `/${sentence.audio}` : undefined}
                   className="rounded-full p-1.5 hover:bg-indigo-50"
                   iconSize={15}
                   stopOnUnmount={false}

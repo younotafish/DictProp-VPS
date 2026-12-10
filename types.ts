@@ -175,6 +175,22 @@ export interface SentenceData {
   catalogFavoriteOf?: string;
   /** Which catalog a catalogFavoriteOf names: 'real-life' or 'essay' (RedNote favorites use their own field). */
   catalogFavoriteKind?: 'real-life' | 'essay';
+  /**
+   * The themed-vocabulary word this sentence was favorited from (its catalog word id), when the word's
+   * first example was favorited on the word card's back (services/vocabFavorites.ts). Like the catalog
+   * favorites above, it is the learner's own sentence carrying none of the catalog fields, so the
+   * Sentences tab and Today's loop take it as any saved sentence and the enrichment cycle enriches it as
+   * one; this field alone ties it back to its word.
+   */
+  vocabExampleFavoriteOf?: string;
+  /**
+   * The RedNote line's own recording, as a public path ('/rednote-audio/<collection id>/<line number>.mp3'),
+   * carried by its progress record and by a favorite of it (services/rednoteProgress.ts,
+   * services/rednoteFavorites.ts) so every surface that reads the line plays the recording before any TTS
+   * voice. Absent where the line has no aligned clip — the caption it corrects, or an alignment failure —
+   * and on every other kind of sentence.
+   */
+  audioUrl?: string;
   imageUrl?: string; // Attached or prepared image (base64/API URL in memory; IDB/server marker once offloaded)
   analysis?: SentenceAnalysis;
   /**
