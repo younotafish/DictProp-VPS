@@ -33,7 +33,7 @@ const ThemeTile: React.FC<{
             src={`/${cover}`}
             alt=""
             loading="lazy"
-            className="h-28 w-[3.94rem] shrink-0 rounded-xl object-cover sm:h-32 sm:w-[4.5rem]"
+            className="h-[4.5rem] w-32 shrink-0 rounded-xl object-cover sm:h-[5.06rem] sm:w-36"
           />
         )}
         <div className="flex min-w-0 flex-1 flex-col">

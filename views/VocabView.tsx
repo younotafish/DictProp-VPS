@@ -93,6 +93,7 @@ export const VocabView: React.FC<VocabViewProps> = ({
         title={lastTheme.title}
         subtitle={`${lastTheme.theme} · ${lastTheme.themeEn}`}
         image={(at?.line ?? lastTheme.words[0])?.image}
+        imageShape="landscape"
         summary={summary}
         lastActiveAt={last.activity.at}
         now={now}

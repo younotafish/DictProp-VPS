@@ -75,7 +75,7 @@ export const VocabWordRow = React.memo(function VocabWordRow({
               src={`/${word.image}`}
               alt=""
               loading="lazy"
-              className="h-24 w-[3.375rem] rounded-lg object-cover sm:h-28 sm:w-[3.94rem]"
+              className="h-[3.94rem] w-28 rounded-lg object-cover sm:h-[4.5rem] sm:w-32"
             />
             <span className="absolute left-1 top-1 flex h-5 min-w-5 items-center justify-center rounded-md bg-black/55 px-1 text-[10px] font-bold tabular-nums text-white">
               {word.position}

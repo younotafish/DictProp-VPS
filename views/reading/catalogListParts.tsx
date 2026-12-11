@@ -121,6 +121,8 @@ export const ContinueCard: React.FC<{
   title: string;
   subtitle?: string;
   image?: string;
+  /** Episode pictures are portrait poster crops; Word Topics photos are 16:9. */
+  imageShape?: 'portrait' | 'landscape';
   summary: ReviewSummary;
   lastActiveAt: number;
   now: number;
@@ -131,14 +133,18 @@ export const ContinueCard: React.FC<{
   onResume: () => void;
   /** The collection to go on to once this one has nothing left to review: it takes the card's main button. */
   next?: { title: string; onOpen: () => void };
-}> = ({ eyebrow, title, subtitle, image, summary, lastActiveAt, now, resumePosition, resumeLabel, onOpen, onResume, next }) => {
+}> = ({ eyebrow, title, subtitle, image, imageShape = 'portrait', summary, lastActiveAt, now, resumePosition, resumeLabel, onOpen, onResume, next }) => {
   const percent = summary.total === 0 ? 0 : Math.round((summary.reviewed / summary.total) * 100);
   return (
     <section className="mb-6 overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-slate-200">
       <div className="flex gap-3 p-3 sm:gap-4 sm:p-4">
         {image && (
           <button type="button" onClick={onOpen} className="shrink-0" tabIndex={-1} aria-hidden>
-            <img src={`/${image}`} alt="" className="h-24 w-[3.375rem] rounded-xl object-cover sm:h-28 sm:w-[3.94rem]" />
+            <img
+              src={`/${image}`}
+              alt=""
+              className={`rounded-xl object-cover ${imageShape === 'landscape' ? 'h-[3.94rem] w-28 sm:h-[4.5rem] sm:w-32' : 'h-24 w-[3.375rem] sm:h-28 sm:w-[3.94rem]'}`}
+            />
           </button>
         )}
         <div className="flex min-w-0 flex-1 flex-col">

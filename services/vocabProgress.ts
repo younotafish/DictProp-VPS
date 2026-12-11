@@ -55,7 +55,8 @@ export function buildVocabStudyItems(
  * The copy of a word's progress record with the word's current catalog analysis, or null when it already has
  * it (or isn't one, or its word is gone or deleted). Records born before words opened in the sentence lesson
  * carry the old word-card analysis in `wordAnalysis` and the theme's title as their source; this copy drops
- * the one and puts the word's source in place of the other. The schedule and everything else stay as they are.
+ * the one and puts the word's source in place of the other. A record whose picture is no longer the word's (the poster
+crops gave way to photos) takes the current one too. The schedule and everything else stay as they are.
  */
 export function withCurrentVocabAnalysis(
   item: StoredItem,
@@ -65,10 +66,18 @@ export function withCurrentVocabAnalysis(
   const data = item.data as SentenceData & { wordAnalysis?: unknown };
   if (data.catalogKind !== 'vocab' || data.catalogDeleted || !data.catalogSentenceId) return null;
   const word = wordsById.get(data.catalogSentenceId);
-  if (!word?.analysisRev || (data.catalogAnalysisRev === word.analysisRev && !('wordAnalysis' in data))) return null;
+  if (!word?.analysisRev) return null;
+  const imageUrl = `/${word.image}`;
+  if (data.catalogAnalysisRev === word.analysisRev && !('wordAnalysis' in data) && data.imageUrl === imageUrl) return null;
   const { wordAnalysis: _old, ...rest } = data;
   return {
     ...item,
-    data: { ...rest, analysis: word.analysis, catalogAnalysisRev: word.analysisRev, sourceSense: vocabWordSource(word.themeName) },
+    data: {
+      ...rest,
+      analysis: word.analysis,
+      catalogAnalysisRev: word.analysisRev,
+      sourceSense: vocabWordSource(word.themeName),
+      imageUrl,
+    },
   };
 }

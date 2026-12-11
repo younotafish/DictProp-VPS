@@ -127,3 +127,14 @@ test('a record with an older analysis, or the old word-card analysis, takes the 
   assert.equal(withCurrentVocabAnalysis({ ...old, data: { ...(old.data as SentenceData), catalogDeleted: true } }, byId), null, 'word deleted');
   assert.equal(withCurrentVocabAnalysis(old, new Map()), null, 'word gone from the catalog');
 });
+
+test('a record whose picture is no longer the word’s takes the current picture and keeps everything else', () => {
+  const byId = new Map([[word('01').id, word('01')]]);
+  const current = createVocabProgressItem(word('01'), 1);
+  const stale = { ...current, data: { ...(current.data as SentenceData), imageUrl: '/vocab/body-fluids/01.old-crop.webp' } };
+  const refreshed = withCurrentVocabAnalysis(stale, byId);
+  assert.ok(refreshed);
+  assert.equal((refreshed.data as SentenceData).imageUrl, `/${word('01').image}`);
+  assert.equal((refreshed.data as SentenceData).catalogAnalysisRev, 'rev-new');
+  assert.equal(withCurrentVocabAnalysis(refreshed, byId), null, 'current once refreshed');
+});
